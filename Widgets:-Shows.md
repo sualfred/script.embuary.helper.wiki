@@ -30,6 +30,21 @@ Example
 Returns a listing with the most recent added episode if all other episodes of this show are already watched. If more than 1 episode of the updated show is unwatched it will return the show instead.
 Long story short: You will get a mixed result of episodes and TV show folders.
 
+## Get similar items based on TV show
+Example
+
+`plugin://script.embuary.helper/?info=getsimilar&dbid=$INFO[ListItem.DBID]&type=tvshow&tag=HDR`
+
+**Explanation**
+* dbid = required
+* type = required
+* tag = optional, additional filter option to filter by library tag 
+
+**Available item properties**
+* ListItem.Property(searchstring) = TV show that was used for the query
+
+Picks up to 2 random genres of the item and returns similar items of your library.
+
 ## Get media by random genre
 Example
 
