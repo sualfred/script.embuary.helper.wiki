@@ -43,7 +43,7 @@ Example
 **Available item properties**
 * ListItem.Property(searchstring) = Item that was used for the query
 
-Picks up to 2 random genres of the item and returns similar items of your library.
+Picks up to 2 random genres of a random watched item and returns similar items of your library.
 
 ## Get similar items based on TV show
 Example
