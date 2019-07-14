@@ -29,7 +29,7 @@ Example 2
 `plugin://script.embuary.helper/?info=getseasonal&amp;list=horror&type=movie`
 
 **Explanation**
-* list = required, possible values ('horror','starwars','startrek','xmas')
+* list = required, possible values: 'horror','starwars','startrek','xmas'
 * limit = optional (eg 'limit=15' -> if no 'type' is provided it will return 15 movies and 15 shows)
 * type = optional
 
