@@ -30,7 +30,7 @@ Example
 Returns a listing with the most recent added episode if all other episodes of this show are already watched. If more than 1 episode of the updated show is unwatched it will return the show instead.
 Long story short: You will get a mixed result of episodes and TV show folders.
 
-## Get suggestions based on a watched TV shows
+## Get suggestions based on a watched TV show
 Example
 
 `plugin://script.embuary.helper/?info=getsimilar&type=tvshow&pos=0&tag=HDR`
