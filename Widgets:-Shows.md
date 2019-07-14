@@ -21,7 +21,7 @@ Example
 
 Returns suggestions based on a random genre of your library
 
-## Get seasons
+## Get episodes of season
 Example 1
 
 `plugin://script.embuary.helper/?info=getseasons&dbid=$INFO[ListItem.DBID]&allseasons=false`
@@ -35,3 +35,18 @@ Example 2
 * allseasons = false/true, to show or hide the "all seasons" item
 
 Returns all available season of a TV show
+
+## Get seasons by episode
+Example 1
+
+`plugin://script.embuary.helper/?info=getseasonepisodes&dbid=$INFO[ListItem.DBID]&season=$INFO[ListItem.Season]`
+
+Example 2
+
+`plugin://script.embuary.helper/?info=getseasonepisodes&title='$ESCINFO[ListItem.TvShowTitle]'&season=$INFO[ListItem.Season]`
+
+**Explanation**
+* dbid or title = one of them is required
+* season= required
+
+Returns all available episodes of a season.
