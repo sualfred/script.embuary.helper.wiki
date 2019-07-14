@@ -23,6 +23,7 @@ Parse own JSON calls to return a listing.
 Example 1
 
 `plugin://script.embuary.helper/?info=getseasonal&amp;list=horror&limit=15`
+
 Example 2
 
 `plugin://script.embuary.helper/?info=getseasonal&amp;list=horror&type=movie`
