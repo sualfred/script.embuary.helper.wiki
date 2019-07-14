@@ -1,1 +1,18 @@
-asdfas
+## Get item details by DBID
+Example
+`plugin://script.embuary.helper/?info=bydbid&dbid=$INFO[ListItem.DBID]&type=$INFO[ListItem.DBType]`
+
+Returns a list with only 1 item (the current focused one). Used for skin hacks to easily get the properties from above via a hidden list container.
+
+## Parse own JSON calls to the script
+Example
+`plugin://script.embuary.helper/?info=byargs&filter_args={}&sort_args={}&limit=10&tag=HDR`
+
+**Explanation**
+* {} = as to be encoded (https://www.urlencoder.org/)
+* filter_args = required
+* sort_args = optional
+* limit = optional
+* tag = optional, additional filter option to filter by library tag 
+
+Parse own JSON calls to return a listing.
