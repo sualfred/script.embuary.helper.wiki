@@ -36,7 +36,7 @@ Example 2
 
 Returns all available season of a TV show
 
-## Get seasons by episode
+## Get episodes of season
 Example 1
 
 `plugin://script.embuary.helper/?info=getseasonepisodes&dbid=$INFO[ListItem.DBID]&season=$INFO[ListItem.Season]`
