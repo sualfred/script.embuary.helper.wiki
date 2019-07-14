@@ -85,3 +85,16 @@ Example
 
 Returns all available genres. Each ListItem has 4 posters of each single genre stored as property.
 
+## Get more TV shows starring with
+Example
+
+`plugin://script.embuary.helper/?info=getitemsbyactor&type=tvshow&dbid=$INFO[ListItem.DBID]`
+
+**Explanation**
+* dbid = required
+* type = required
+
+**Available item properties**
+* ListItem.Property(searchstring) = Actor
+
+Picks a random person from the first 4 actor values of the library item (mostly the main cast) and returns other movies with this actor.
