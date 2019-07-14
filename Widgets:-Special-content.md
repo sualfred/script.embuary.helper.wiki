@@ -11,7 +11,7 @@ Example
 `plugin://script.embuary.helper/?info=byargs&filter_args={}&sort_args={}&limit=10&tag=HDR`
 
 **Explanation**
-* {} = as to be encoded (https://www.urlencoder.org/)
+* {} = has to be encoded (https://www.urlencoder.org/). See https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
 * filter_args = required
 * sort_args = optional
 * limit = optional
