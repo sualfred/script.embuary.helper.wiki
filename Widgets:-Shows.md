@@ -21,7 +21,7 @@ Example
 
 Returns suggestions based on a random genre of your library
 
-## Get episodes of season
+## Get seasons of TV show
 Example 1
 
 `plugin://script.embuary.helper/?info=getseasons&dbid=$INFO[ListItem.DBID]&allseasons=false`
