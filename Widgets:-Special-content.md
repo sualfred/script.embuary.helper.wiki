@@ -1,3 +1,18 @@
+## Get cast
+Example 1
+
+`plugin://script.embuary.helper?info=getcast&type=tvshow&title='$ESCINFO[VideoPlayer.TVShowTitle]'`
+
+Example 2
+
+`plugin://script.embuary.helper?info=getcast&type=movie&dbid=$INFO[ListItem.DBID]`
+
+**Explanation**
+* title / dbid = one of them is required
+* type = required (tvshow or movie)
+
+Returns the cast of a item. The listing has no <onclick> command set so skinners can use what ever they want by adding their own commands to the list container.
+
 ## Get item details by DBID
 Example
 
