@@ -18,3 +18,18 @@ Example
 * tag = optional, additional filter option to filter by library tag 
 
 Parse own JSON calls to return a listing.
+
+## Seasonal widgets
+Example 1
+
+`plugin://script.embuary.helper/?info=getseasonal&amp;list=horror&limit=15`
+Example 2
+
+`plugin://script.embuary.helper/?info=getseasonal&amp;list=horror&type=movie`
+
+**Explanation**
+* list = required, possible values ('horror','starwars','startrek','xmas')
+* limit = optional (eg 'limit=15' -> if no 'type' is provided it will return 15 movies and 15 shows)
+* type = optional
+
+By default it returns a mixed of matching items to your season. 'horror' is great for halloween for example.
