@@ -9,6 +9,16 @@ Example
 
 Returns in progress items.
 
+## Get next up episode
+Example
+
+`plugin://script.embuary.helper/?info=getnextup&tag=HDR`
+
+**Explanation**
+* tag = optional, additional filter option to filter by library tag 
+
+Returns a listing with the first unwatched or in progress episode of watched TV shows.
+
 ## Get media by random genre
 Example
 
