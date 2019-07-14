@@ -9,6 +9,21 @@ Example
 
 Returns in progress items.
 
+## Get similar items based on movie
+Example
+
+`plugin://script.embuary.helper/?info=getsimilar&dbid=$INFO[ListItem.DBID]&type=movie&tag=HDR`
+
+**Explanation**
+* dbid = required
+* type = required
+* tag = optional, additional filter option to filter by library tag 
+
+**Available item properties**
+* ListItem.Property(searchstring) = Movie that was used for the query
+
+Picks up to 2 random genres of the item and returns similar items of your library.
+
 ## Get movies by random genre
 Example
 
