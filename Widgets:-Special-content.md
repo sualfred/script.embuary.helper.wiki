@@ -33,4 +33,4 @@ Example 2
 * limit = optional (eg 'limit=15' -> if no 'type' is provided it will return 15 movies and 15 shows)
 * type = optional
 
-By default it returns a mixed of matching items to your season. 'horror' is great for halloween for example.
+By default it returns a mix of matching items to your "season".
