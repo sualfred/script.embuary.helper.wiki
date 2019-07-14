@@ -1,3 +1,13 @@
+## Get in progress media
+Example
+
+`plugin://script.embuary.helper/?info=getinprogress&tag=HDR`
+
+**Explanation**
+* tag = optional, additional filter option to filter by library tag 
+
+Returns a mix of in progress movies and shows.
+
 ## Get media by random genre
 Example
 
