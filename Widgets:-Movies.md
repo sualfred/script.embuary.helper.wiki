@@ -9,6 +9,23 @@ Example
 
 Returns in progress items.
 
+## Get suggestions based on a watched movies
+Example
+
+`plugin://script.embuary.helper/?info=getsimilar&type=movie&pos=0&tag=HDR`
+
+**Explanation**
+* type = required
+* pos = optional, will return the result of the most recent watched item (starts with "0")
+* tag = optional, additional filter option to filter by library tag 
+
+Returns similar movies to recently watched items. By default it is using a random watched item.
+
+**Available item properties**
+* ListItem.Property(searchstring) = Item that was used for the query
+
+Picks up to 2 random genres of the item and returns similar items of your library.
+
 ## Get similar items based on movie
 Example
 
