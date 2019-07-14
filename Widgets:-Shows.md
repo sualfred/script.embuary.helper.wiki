@@ -71,3 +71,15 @@ Example 2
 * season= required
 
 Returns all available episodes of a season.
+
+## Get TV show genres
+Example
+
+`plugin://script.embuary.helper/?info=getgenre&type=tvshow`
+
+**Explanation**
+* type = required
+
+Returns all available genres. Each ListItem has 4 posters of each single genre stored as property:
+ListItem.Property(poster.0),ListItem.Property(poster.1),ListItem.Property(poster.2),ListItem.Property(poster.3)
+
