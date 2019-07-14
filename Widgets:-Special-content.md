@@ -3,7 +3,7 @@ Example
 
 `plugin://script.embuary.helper/?info=bydbid&dbid=$INFO[ListItem.DBID]&type=$INFO[ListItem.DBType]`
 
-Returns a list with only 1 item (the current focused one). Used for skin hacks to easily get the properties from above via a hidden list container.
+Returns a list with only 1 item (the current focused one). Used for skin hacks to easily get properties like ListItem.Property(Genre.0) or ListItem.Property(Country.1) via a hidden list container.
 
 ## Parse own JSON calls to the script
 Example
