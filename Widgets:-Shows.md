@@ -28,6 +28,7 @@ Example
 * tag = optional, additional filter option to filter by library tag 
 
 Returns a listing with the most recent added episode if all other episodes of this show are already watched. If more than 1 episode of the updated show is unwatched it will return the show instead.
+Long story short: You will get a mixed result of episodes and TV show folders.
 
 ## Get media by random genre
 Example
