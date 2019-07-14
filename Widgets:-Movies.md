@@ -19,8 +19,6 @@ Example
 * pos = optional, will return the result of the most recent watched item (starts with "0")
 * tag = optional, additional filter option to filter by library tag 
 
-Returns similar movies to recently watched items. By default it is using a random watched item.
-
 **Available item properties**
 * ListItem.Property(searchstring) = Item that was used for the query
 
