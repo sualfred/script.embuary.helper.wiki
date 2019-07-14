@@ -19,6 +19,16 @@ Example
 
 Returns a listing with the first unwatched or in progress episode of watched TV shows.
 
+## Get recently updated TV shows
+Example
+
+`plugin://script.embuary.helper/?info=getnewshows&tag=HDR`
+
+**Explanation**
+* tag = optional, additional filter option to filter by library tag 
+
+Returns a listing with the most recent added episode if all other episodes of this show are already watched. If more than 1 episode of the updated show is unwatched it will return the show instead.
+
 ## Get media by random genre
 Example
 
