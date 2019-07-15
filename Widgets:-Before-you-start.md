@@ -8,3 +8,8 @@ All movie, TV show and episode listings have special properties available:
 * ListItem.Property(Writer.%i)
 
 %i = 0, 1, 2 , 3, etc.
+
+## Special characters like umlauts or commas
+It's highly recommended to escape all info labels that could contain special characters or commas if you are providing them to script. Otherwise it's possible that things are going to break. Just use $ESCINFO[] or  $ESCVAR[] wrapped in a ''.
+Example:
+`'$ESCINFO[ListItem.Title]'`
