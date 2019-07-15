@@ -48,4 +48,4 @@ Example 2
 * limit = optional (eg 'limit=15' -> if no 'type' is provided it will return 15 movies and 15 shows)
 * type = optional
 
-By default it returns a mix of matching items to your "season".
+By default it returns a mix of matching items to your "season". So it's possible that a listing contains movies, shows or episode at the same time.
