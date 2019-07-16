@@ -1,6 +1,6 @@
 ## Go to path
 
-Closes all dialogs and goes to provided path. If media window is active it updates the window content instead of using destroying the window history.
+Closes all dialogs and goes to provided path. If a media window is active it updates the window content instead of destroying the window history.
 
 `RunScript(script.embuary.helper,action=goto,path='$ESCINFO[ListItem.Filenameandpath]',target=videos)`
 
