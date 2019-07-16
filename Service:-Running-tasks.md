@@ -66,7 +66,7 @@ Just add `&reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)` to the end o
 
 `<content>plugin://script.embuary.helper/?info=getinprogress&amp;reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)]</content>`
 
-## Audiotracks detection
+## Player audio track detection
 The service checks the playing item for all available audio languages. Useful for skinners who want to show a "change audiotrack" button if more than 1 track is available.
 
 **Example**
@@ -80,7 +80,7 @@ The service checks the playing item for all available audio languages. Useful fo
 </control>
 ```
 
-## Audio and subtitle info labels
+## Player audio and subtitle info labels
 All VideoPlayer.Audio* info values of Kodi only return the current active track. There is no builtin way to get the additional available ones. The service will call a database query on playback start and adds the result to window properties.
 
 **Result** (%i = 0,1,2,3,4, etc)
