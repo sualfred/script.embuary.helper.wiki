@@ -2,6 +2,10 @@
 The service part of this script supports realtime blurring of background images. This feature is very expensive because each image gets "downloaded" as copy, shrinked, processed and stored in the userdata folder with a minimal filesize. Depending on the database size this folder can grow bigger than expected after while. But don't worry, each file is just a few kilobyte.
 Once the image is already blurred it doesn't get updated again (if you don't change the blurring radius). So you won't see any speed penalties after it. I highly reccomend to not use this feature with lemon devices like a Raspberry Pi 1-3.
 
+_Note: Blurring a image is also available as manual command_
+
+https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#blur-image
+
 ## How it works
 The service is calling the texture path of a image control every 1s in a endless loop. The processed image path is going to be stored in a window property. This property can be used to display the background image. 
 
