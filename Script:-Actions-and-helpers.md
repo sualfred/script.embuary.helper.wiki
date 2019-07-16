@@ -125,10 +125,20 @@ Blurs provided image and saves its path to a window property.
 * `Window(home).Property(MyProp_blurred)` = the image path
 * `Window(home).Property(MyProp_color)` = the average color
 
-**Split value**
+## Split value
+Splits a provided value by the set separator to window properties.
 
-``
+**Example**
 
-**Set / update library info value**
+`RunScript(script.embuary.helper,action=split,value='$ESCINFO[ListItem.Genre],separator='" / "',prop=MySplit)`
 
-``
+**Result example**
+
+* `Window(home).Property(MySplit.0)`
+* `Window(home).Property(MySplit.1)`
+* `Window(home).Property(MySplit.2)`
+
+## Set / update library info value via JSON
+Updates a info value of a stored library item. Please check https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
+
+`RunScript(script.embuary.helper,action=setinfo,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType],field=overlay,value=6)`
