@@ -38,6 +38,6 @@ Opens the Yes/No dialog with custom actions. Multiple actions are possible if th
 * `yesaction=` = actions for the "Yes" button
 * `noaction=` = actions for the "No" button
 
-** Example call**
+**Example call**
 
 `RunScript(script.embuary.helper,action=dialogyesno,header=$LOCALIZE[31313],message=$LOCALIZE[31314][CR][CR]$LOCALIZE[31315],yesaction=action1|action2)`
