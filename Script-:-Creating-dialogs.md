@@ -24,11 +24,18 @@ Up to 30 select items are supported.
 ```
 
 ## Textviewer
-Opens the textviewer with custom content.
+Opens the text viewer with custom content.
 
 **Example call**
 
 `RunScript(script.embuary.helper,action=textviewer,header=$LOCALIZE[24036],message='$ESCINFO[ListItem.AddonNews]')`
+
+## OK dialog
+Opens the OK dialog with custom content.
+
+**Example call**
+
+`RunScript(script.embuary.helper,action=dialogok,header=$LOCALIZE[24036],message='$ESCINFO[ListItem.AddonNews]')`
 
 ## Yes/No dialog
 Opens the Yes/No dialog with custom actions. Multiple actions are possible if they are divided by `|`.
