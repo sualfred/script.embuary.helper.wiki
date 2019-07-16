@@ -1,6 +1,5 @@
 ## Information
-The cinema mode is a simple way to add trailers and own available intros in the beginning of movie or episode playback.
-It needs a deeper skin integration and doesn't work out of the box.
+The cinema mode is a simple way (or complex way for skinner newbies) to add trailers and own available intros in the beginning of movie or episode playback. It needs a deeper skin integration and doesn't work out of the box.
 
 **Note:** Intros or trailers, one of them has to be configured!
 
