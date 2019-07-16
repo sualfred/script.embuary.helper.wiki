@@ -70,7 +70,7 @@ Resets all container positions to 0. Multiple ID's have to be splitted by `||`.
 
 `RunScript(script.embuary.helper,action=resetposition,container=101||102||103||104||105||106,only=inactive)`
 
-## Browse show of active episode
+## Browse TV show of active episode
 
 Closes all dialogs and jumps to the root of the TV show with provided DBID.
 
@@ -108,9 +108,22 @@ Useful if you want to get TV show values on season level.
 </window>
 ```
 
-**Blur image**
+## Blur image
+Blurs provided image and saves its path to a window property.
 
-``
+**Optional arguments**
+
+* `prop=` (Prefix of the property. Default = "output")
+* `radius=` (Blurring strength. Script default is "2", but this can be different if a skin setting has overwritten it.)
+
+**Example**
+
+`RunScript(script.embuary.helper,action=blurimg,file='"special://skin/extras/file.jpg"',prop=MyProp,radius=4)`
+
+**Result**
+
+* `Window(home).Property(MyProp_blurred)` = the image path
+* `Window(home).Property(MyProp_color)` = the average color
 
 **Split value**
 
