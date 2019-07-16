@@ -4,7 +4,7 @@
 
 This script has been developed to get all of my Embuary features to work.
 
-But since it's feature rich its also possible to be useful for any other skinner who wants to get awesome things done in his own skinning project. 
+But since it's feature rich it's also useful for any other skinner who wants to get special things done in his own skinning project. 
 
 ## Supported Kodi versions
 * Krypton
