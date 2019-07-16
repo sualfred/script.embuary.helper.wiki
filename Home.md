@@ -16,6 +16,6 @@ But since it's feature rich it's also useful for any other skinner who wants to 
 * The Krypton version never hits the Kodi repo and is only available on my personal one
 
 ## Important for TVOS and some Linux users
-It's possible that you will get PIL errors in your logs. This error is not related to the script and are caused by incomplete or broken shipped Python PIL packages of your operation system. That means that things like the blurring feature won't work on your end. 
+It's possible that you will get PIL errors in your logs. This error is not related to the script and is caused by incomplete or broken shipped Python PIL packages of your operation system. That means that things like the blurring feature won't work on your end. 
 
 I've muted the error for Krypton but haven't applied this to the Leia branch, because you guys (Linux users) should be able to fix it manually by changing your installed Python module packages.
