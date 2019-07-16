@@ -56,7 +56,7 @@ Plays a random item of the container or of a widget
 
 **Optional argument**
 
-* `id=`(widget container ID) 
+* `id=` (widget container ID) 
 
 `RunScript(script.embuary.helper,action=playrandom,id=123)`
 
@@ -72,11 +72,41 @@ Resets all container positions to 0. Multiple ID's have to be splitted by `||`.
 
 ## Browse show of active episode
 
-``
+Closes all dialogs and jumps to the root of the TV show with provided DBID.
 
-**Get TV show details by episode**
+`RunScript(script.embuary.helper,action=jumptoshow_by_episode,dbid=$INFO[ListItem.DBID])`
 
-``
+## Get TV show details by episode as window property
+
+Useful if you want to get TV show values on season level.
+
+**Returned properties**
+* `Window(home).Property(tvshow.dbid)` (TV show DBID)
+* `Window(home).Property(tvshow.rating)` (TV show rating)
+* `Window(home).Property(tvshow.seasons)` (Total TV show seasons)
+* `Window(home).Property(tvshow.episodes)` (Total TV show episodes)
+* `Window(home).Property(tvshow.watchedepisodes)` (Total TV show watched episodes)
+* `Window(home).Property(tvshow.unwatchedepisodes)` (Total TV show unwatched episodes)
+
+**Example invisible overlay as call on season level**
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<window id="1118" type="dialog">
+<visible>Container.Content(seasons) + String.IsEmpty(Container.Pluginname)</visible>
+<onload condition="Integer.IsGreater(ListItemAbsolute(0).Season,0) + !String.IsEmpty(Container.ListItemAbsolute(0).DBID)">RunScript(script.embuary.helper,action=details_by_season,dbid=$INFO[Container.ListItemAbsolute(0).DBID])</onload>
+<onload condition="Integer.IsGreater(ListItemAbsolute(1).Season,0) + !String.IsEmpty(Container.ListItemAbsolute(1).DBID)">RunScript(script.embuary.helper,action=details_by_season,dbid=$INFO[Container.ListItemAbsolute(1).DBID])</onload>
+<onload condition="Integer.IsGreater(ListItemAbsolute(2).Season,0) + !String.IsEmpty(Container.ListItemAbsolute(2).DBID)">RunScript(script.embuary.helper,action=details_by_season,dbid=$INFO[Container.ListItemAbsolute(2).DBID])</onload>
+<onload condition="Integer.IsGreater(ListItemAbsolute(3).Season,0) + !String.IsEmpty(Container.ListItemAbsolute(3).DBID)">RunScript(script.embuary.helper,action=details_by_season,dbid=$INFO[Container.ListItemAbsolute(3).DBID])</onload>
+<onunload>ClearProperty(tvshow.dbid,home)</onunload>
+<onunload>ClearProperty(tvshow.rating,home)</onunload>
+<onunload>ClearProperty(tvshow.seasons,home)</onunload>
+<onunload>ClearProperty(tvshow.episodes,home)</onunload>
+<onunload>ClearProperty(tvshow.watchedepisodes,home)</onunload>
+<onunload>ClearProperty(tvshow.unwatchedepisodes,home)</onunload>
+<controls/>
+</window>
+```
 
 **Blur image**
 
