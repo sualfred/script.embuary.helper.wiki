@@ -1,0 +1,91 @@
+## Go to path
+
+Closes all dialogs and goes to provided path. If media window is active it updates the window content instead of using destroying the window history.
+
+`RunScript(script.embuary.helper,action=goto,path='$ESCINFO[ListItem.Filenameandpath]',target=videos)`
+
+## Play item
+
+Plays item via PlayMedia() but closes all dialogs before.
+
+`RunScript(script.embuary.helper,action=playitem,item='$ESCINFO[ListItem.Filenameandpath]')`
+
+## Play SFX sound
+
+Plays .wav file. Benefit: SFX sounds are not touching the player at all. GUI and player sounds are still hearable even the .wav is played.
+
+`RunScript(script.embuary.helper,action=playsfx,path='"special://skin/extras/holiday/winterintro.wav"')`
+
+## Play all
+Plays all content of a container. This is also supported for widgets if a <onclick> command is provided to the widget container.
+
+**Optional arguments**
+
+* `container=` (container ID)
+* `method=` (shuffle / fromhere)
+
+**Example: Play all items**
+
+`RunScript(script.embuary.helper,action=playall)`
+
+**Example: Play all items with shuffle enabled**
+
+`RunScript(script.embuary.helper,action=playall,method=shuffle)`
+
+**Example: Play all items from here from a widget with ID 123** (starting from the current focus position)
+
+`RunScript(script.embuary.helper,action=playall,id=123,method=fromhere)`
+
+## Play folder
+Plays all content of a TV show or season folder.
+
+**Optional arguments**
+
+* `shuffle=true` (to randomize the playback)
+
+**Example: Play all episodes of a TV show by providing its DBID**
+
+`RunScript(script.embuary.helper,action=playfolder,dbid=$INFO[ListItem.DBID],shuffle=true)`
+
+**Example: Play and shuffle all episodes of a season by providing its season DBID**
+
+`RunScript(script.embuary.helper,action=playfolder,dbid=$INFO[ListItem.DBID],type=season)`
+
+## Play random
+Plays a random item of the container or of a widget
+
+**Optional argument**
+
+* `id=`(widget container ID) 
+
+`RunScript(script.embuary.helper,action=playrandom,id=123)`
+
+## Reset container positions
+
+Resets all container positions to 0. Multiple ID's have to be splitted by `||`.
+
+**Optional argument**
+
+* `only=inactive` (only reset position for not focused items)
+
+`RunScript(script.embuary.helper,action=resetposition,container=101||102||103||104||105||106,only=inactive)`
+
+## Browse show of active episode
+
+``
+
+**Get TV show details by episode**
+
+``
+
+**Blur image**
+
+``
+
+**Split value**
+
+``
+
+**Set / update library info value**
+
+``
