@@ -43,7 +43,7 @@ Example
 
 `Skin.String(BlurRadius,5)`
 
-## A very simple implementation example
+## A very simplified implementation example
 
 The variable that is controlling the background image source:
 ```
