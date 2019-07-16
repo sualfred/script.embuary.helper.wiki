@@ -30,9 +30,12 @@ Works for own widget containers or via button in DialogVideo.xml for example.
 
 `RunScript(script.embuary.helper,action=playcinema)`
 
-## Calling via context menu**
+## Calling via context menu
 
-More tricky, because the context menu has no ListItem.foobar values stored. This means we have provide the values somehow.
+More tricky, because the context menu has no ListItem.foobar values stored. This means we have provide the values somehow. And the context menu plugin method wasn't enough so I highly recommend to do it on skin level. This also gives you the benefit to place the items on top of the list instead on the bottom. 
+
+**Example**
+
 In Embuary I have a invisible button control in my focusedlayout definitions:
 
 ```
