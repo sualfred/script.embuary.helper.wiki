@@ -31,7 +31,12 @@ Opens the textviewer with custom content.
 `RunScript(script.embuary.helper,action=textviewer,header=$LOCALIZE[24036],message='$ESCINFO[ListItem.AddonNews]')`
 
 ## Yes/No dialog
-Opens the Yes/No dialog with custom actions.
+Opens the Yes/No dialog with custom actions. Multiple actions are possible if they are divided by `|`.
+
+**Parameters**
+
+* `yesaction=` = actions for the "Yes" button
+* `noaction=` = actions for the "No" button
 
 ** Example call**
 
