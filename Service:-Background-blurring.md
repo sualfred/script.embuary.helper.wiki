@@ -31,7 +31,7 @@ Changing the default config requires a daemon restart! Otherwise the changes wil
 
 By default the script is looking for a image control with the ID "100000". This value can be changed by skinners.
 
-Example
+**Example**
 
 `Skin.String(BlurContainer,1234)`
 
@@ -39,7 +39,7 @@ Example
 
 The default config processes the images with a blurring radius of 2. If a softer or heavier blurring is wanted it can be changed by setting a own value to a skin setting. I suggest values between 1-10.
 
-Example
+**Example**
 
 `Skin.String(BlurRadius,5)`
 
