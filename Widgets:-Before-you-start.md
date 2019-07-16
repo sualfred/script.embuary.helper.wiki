@@ -18,3 +18,10 @@ It's highly recommended to escape all info labels that could contain special cha
 Example:
 
 `'$ESCINFO[ListItem.Title]'`
+
+## Use the widget listing
+
+I do offer most of all regular widgets as accessable node by accessing the addon via the video addons listing.
+It also supports Emby for Kodi so users can simply pick widgets based on the wanted Emby library.
+
+But this requires a good Skin Shortcuts Script integration :)
