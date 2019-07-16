@@ -23,8 +23,8 @@ Works for own widget containers or via button in DialogVideo.xml for example.
 
 **Optional arguments**
 
-* `dbid=' (DBID of the movie/episode)
-* `type=' (movie or episode)
+* `dbid=` (DBID of the movie/episode)
+* `type=` (movie or episode)
 
 **Call**
 
