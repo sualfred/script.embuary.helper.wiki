@@ -32,7 +32,7 @@ Works for own widget containers or via button in DialogVideo.xml for example.
 
 ## Calling via context menu
 
-More tricky, because the context menu has no ListItem.foobar values stored. This means we have provide the values somehow. And the context menu plugin method wasn't enough so I highly recommend to do it on skin level. This also gives you the benefit to place the items on top of the list instead on the bottom. 
+More tricky, because the context menu has no ListItem.foobar values stored. This means we have provide the values somehow. And the context menu plugin method is limited so I highly recommend to do it on skin level. This also gives you the benefit to place the items on top of the list instead on the bottom. 
 
 **Example**
 
