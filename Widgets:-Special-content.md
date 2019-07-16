@@ -49,3 +49,27 @@ Example 2
 * type = optional
 
 By default it returns a mix of matching items to your "season". So it's possible that a listing contains movies, shows or episodes at the same time.
+
+## Jump to letter
+Example
+
+`plugin://script.embuary.helper/?info=jumptoletter&amp;showall=false&amp;reload=$INFO[Container.NumItems]`
+
+**Explanation**
+* reload = required
+* showall = optional
+
+Returns the alphabet to quickly jump to a position of the container (#,A-Z). # represents the beginning of the container and depending on the sort direction it will jump to the first or last page of the listing.
+
+By providing `showall=false` it will only display items that are really available.
+
+**Implementation example**
+
+```
+<control type="panel" id="123">
+<visible>[[Container.HasNext | Container.HasPrevious] + [[Container.Content(movies) | Container.Content(sets) | Container.Content(tvshows) | Container.Content(artists) | Container.Content(albums) | Container.Content(addons)] + [String.IsEqual(Container.SortMethod,$LOCALIZE[551]) | String.IsEqual(Container.SortMethod,$LOCALIZE[561]) | String.IsEqual(Container.SortMethod,$LOCALIZE[558]) | String.IsEqual(Container.SortMethod,$LOCALIZE[557]) | String.IsEqual(Container.SortMethod,$LOCALIZE[556])]]]</visible>
+<itemlayout height="45" width="34"/>
+<focusedlayoutheight="45" width="34"/>
+<content>plugin://script.embuary.helper/?info=jumptoletter&amp;showall=false&amp;reload=$INFO[Container.NumItems]</content>
+</control>
+```
