@@ -39,6 +39,10 @@ Some skinners may want splitted ListItem values to use them for resource addons.
 * $INFO[Window(home).Property(Genre.1) = "Crime "
 * $INFO[Window(home).Property(Genre.2) = "Drama"
 
+_Note: It's also available as script command_
+
+https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#blur-image
+
 ## Auto playlist clearing
 Kodi has a stupid bug with dynmaic containers. All widgets, or PlayMedia commands, are using the music playlist no matter if the item that is going to be played is a music or video item. It's a corner case issue, but skinners are having troubles to open the correct playlist window because this behaviour can lead into a filled music and video playlist. That means we have no option to check what is the correct and currently used one.
 
