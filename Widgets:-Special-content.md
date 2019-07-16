@@ -63,6 +63,8 @@ Returns the alphabet to quickly jump to a position of the container (#,A-Z). # r
 
 By providing `showall=false` it will only display items that are really available.
 
+Note: The visiblity is controlled by a skin. So it's recommended to only display the container if the container sortmethod supports it. See example below.
+
 **Implementation example**
 
 ```
