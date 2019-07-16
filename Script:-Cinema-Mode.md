@@ -14,7 +14,7 @@ This skin string has to be filled with a folder path where the intros are stored
 This skin string has to be filled with the amount of trailers which should be played.
 
 ## Calling the cinema mode
-There are multiple ways how to add this to the skin. There is no rule to fit everybodies needs. Butter skinners love to use skin hacks and workaround it should not be a big deal.
+There are multiple ways how to add this to the skin. There is no rule to fit everybodies needs. Better skinners love to use skin hacks and workaround it should not be a big deal.
 
 **Calling via <onlick>**
 
