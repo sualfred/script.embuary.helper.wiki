@@ -55,5 +55,58 @@ The Kodi profile system isn't in a good shape and never was. Since Kodi 18 it's 
 
 As workaround the service monitors some login / master mode stuff to reload the skin to get rid of the most issues. This feature cannot be disabled.
 
+## Auto refresh widgets
+Useful to refresh dynamic widget containers. The service is providing a refresh interval to a window property after:
+* a library item has been updated
+* every 10 minutes
+
+Just add `&reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)` to the end of a content path.
+
+**Simple example**
+
+`<content>plugin://script.embuary.helper/?info=getinprogress&amp;reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)]</content>`
+
+## Audiotracks detection
+The service checks the playing item for all available audio languages. Useful for skinners who want to show a "change audiotrack" button if more than 1 track is available.
+
+**Example**
+
+```
+<control type="button" id="614">
+<onclick>action(AudioNextLanguage)</onclick>
+<visible>!String.IsEmpty(Window(home).Property(EmbuaryPlayerAudioTracks))</visible>
+<visible>!String.IsEmpty(VideoPlayer.AudioLanguage)</visible>
+<visible>!VideoPlayer.Content(musicvideos)</visible>
+</control>
+```
+
+## Audio and subtitle info labels
+All VideoPlayer.Audio* info values of Kodi only return the current active track. There is no builtin way to get the additional available ones. The service will call a database query on playback start and adds the result to window properties.
+
+**Result** (%i = 0,1,2,3,4, etc)
+
+* Window(home).Property(AudioCodec.%i)
+* Window(home).Property(AudioChannels.%i)
+* Window(home).Property(AudioLanguage.%i)
+* Window(home).Property(SubtitleLanguage.%i)
+
+## Get the channel logo for the current playing recording
+There is no Kodi builtin way to get the channel logo of a playing recording, if it has a EPG thumb stored.
+The service tries to find the correct channel logo by the channel name and fills it to a window property.
+
+**Example**
+
+`<texture>$INFO[Window(home).Property(Player.ChannelLogo)]</texture>`
+
+## Get artist and album artworks for music playback
+The script automatically adds artworks to the currently playing song if some of them are missing (like discart of the album).
+This is happen automatically and needs no further implementation.
+
+## Auto fullscreen on playback
+This feature forces Kodi to switch to fullscreen when playback is going to be started. It's disabled by default.
+
+**Enable/disable auto fullscreen**
+
+`Skin.ToggleSetting(StartPlayerFullscreen)`
 
 
