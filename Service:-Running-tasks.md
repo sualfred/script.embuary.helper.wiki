@@ -46,7 +46,7 @@ The background service offers the option to get rid of this issue by clearing th
 
 This "helper" is disabled by default and has to be enabled.
 
-**Enable the playlist monitor** (service restart required)
+**Enable the playlist monitor**
 
 `<onload condition="!Skin.HasSetting(ClearPlaylist)">Skin.ToggleSetting(ClearPlaylist)</onload>`
 
