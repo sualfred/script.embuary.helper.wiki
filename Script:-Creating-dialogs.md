@@ -8,6 +8,23 @@ Special characters and commas in arguments can break the called function. To byp
 * `..&argument='$ESCINFO[ListItem.Plot]'&...`
 * `..&argument='$ESCVAR[MyPlot]'&...`
 
+## Open .txt file
+Since Kodi dropped the support for changelog.txt it's a pita to maintain the changelog in addon.xml (keyword: indentation) and a lot of contributers are still using a more detailed changelog.txt. With this function it's possible to open a text file of your choice in the textviewer dialog.
+
+**Example call**
+
+`RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036])`
+
+Another option is to store the text file content to a window property instead of using the textviewer dialog. This is useful if you want to compare the content of ListItem.AddonNews and changelog.txt so you are able to only show a changelog.txt button if it differs from the content of the addon.xml.
+
+**Example call**
+
+`RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036],prop=MyWindowProp)`
+
+**Result**
+
+`$INFO[Window(home).Property(MyWindowProp)`
+
 ## Select dialog
 Creates a select dialog with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item.
 
