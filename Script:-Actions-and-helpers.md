@@ -138,6 +138,22 @@ Splits a provided value by the set separator to window properties.
 * `Window(home).Property(MySplit.1)`
 * `Window(home).Property(MySplit.2)`
 
+## Check if file exists
+Returns `true` if file exists. Otherwise the window property is going to be cleared.
+
+**Arguments**
+
+* `file=` (required)
+* `prop=` (optional, default is "FileExists")
+
+**Example**
+
+`RunScript(script.embuary.helper,action=lookforfile,file='"C:\install.log"',prop=MyProp)`
+
+**Result**
+
+* `Window(home).Property(MyProp)` = true or empty
+
 ## Set / update library info value via JSON
 Updates a info value of a stored library item. Please check https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
 
