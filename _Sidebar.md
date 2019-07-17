@@ -20,6 +20,7 @@
 
 ### [Create dialogs](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs)
 
+
 ## Service
 
 ### [Background blurring](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring)
@@ -38,6 +39,7 @@
 * [Get channel logo of playing recording](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-the-channel-logo-for-the-current-playing-recording)
 * [Get artist and album artworks for music playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-artist-and-album-artworks-for-music-playback)
 * [Auto fullscreen on playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-fullscreen-on-playback)
+
 
 ## Widgets
 
