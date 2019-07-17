@@ -35,7 +35,7 @@
 * [Text viewer](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#textviewer)
 * [OK dialog](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#ok-dialog)
 [Yes/No dialog](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#yesno-dialog)
-
+_________________
 ## Service
 
 ### [Background blurring](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring)
@@ -60,7 +60,7 @@
 * [Artist and album artworks for music playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-artist-and-album-artworks-for-music-playback)
 * [Auto fullscreen on playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-fullscreen-on-playback)
 
-
+_________________
 ## Widgets
 
 ### [Before you start](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start)
