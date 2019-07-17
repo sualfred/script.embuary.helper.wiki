@@ -1,1 +1,14 @@
-adsf
+### Actions & Helper
+* [Go to path](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#go-to-path)
+* [Play item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-item)
+* [Play SFX sound](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-sfx-sound)
+* [Play all / Play shuffled / Play from here](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-all)
+* [Play folder](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-folder)
+* [Play random](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-random)
+* [Reset container positions](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#reset-container-positions)
+* [Browse TV show of episode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#browse-tv-show-of-active-episode)
+* [Get TV show details by property](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-tv-show-details-by-episode-as-window-property)
+* [Blur image](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#blur-image)
+* [Split value](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#split-value)
+* [Check if file exists](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#check-if-file-exists)
+* [Update library item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
