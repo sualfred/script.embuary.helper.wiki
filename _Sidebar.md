@@ -14,17 +14,17 @@
 * [Check if file exists](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#check-if-file-exists)
 * [Update library item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
 
-## [Change global Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
+### [Change global Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
 
-## [Cinema Mode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode)
+### [Cinema Mode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode)
 
-## [Create dialogs](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs)
+### [Create dialogs](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs)
 
-### Service
+## Service
 
-## [Background blurring](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring)
+### [Background blurring](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring)
 
-## [Running tasks](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks)
+### [Running tasks](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks)
 
 * [The background service](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#the-background-service)
 * [Restarting the service](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#restarting-the-service)
@@ -37,18 +37,18 @@
 * [Player audio and subtitle info labels](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#player-audio-and-subtitle-info-labels)
 * [Get channel logo of playing recording](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-the-channel-logo-for-the-current-playing-recording)
 * [Get artist and album artworks for music playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-artist-and-album-artworks-for-music-playback)
-* [Auto fullscreen on playback](Auto fullscreen on playback)
+* [Auto fullscreen on playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-fullscreen-on-playback)
 
-### Widgets
+## Widgets
 
-## [Before you start](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start)
+### [Before you start](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start)
 
-## [Mixed content](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content)
+### [Mixed content](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content)
 
 * [In progress media](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content#get-in-progress-media)
 * [Media by random genre](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content#get-media-by-random-genre)
 
-## [Movies](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies)
+### [Movies](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies)
 
 * [In progress movies](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-in-progress-movies)
 * [Suggestions based on watched movies](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-suggestions-based-on-watched-movies)
