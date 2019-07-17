@@ -1,4 +1,3 @@
-# Widgets
 ## Additional  properties
 All movie, TV show and episode listings have special properties available:
 * ListItem.Property(Genre.%i)
