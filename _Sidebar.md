@@ -59,3 +59,24 @@
 * [Movie genres](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-movie-genres)
 * [Directed by](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-directed-by)
 * [Movies starring with](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-more-movies-starring-with)
+
+### [TV shows](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows)
+
+* [In progress episodes](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-in-progress-episodes)
+* [Next up episodes](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-next-up-episode)
+* [Recently updated TV shows](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-recently-updated-tv-shows)
+* [Suggestions based on a watched TV show](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-suggestions-based-on-a-watched-tv-show)
+* [Similar items based on a TV show](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-similar-items-based-on-tv-show)
+* [TV shows by andom genre](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-tv-shows-by-random-genre)
+* [Seasons of TV show](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-seasons-of-tv-show)
+* [Episodes of seasons](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-episodes-of-season)
+* [TV show genres](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-tv-show-genres)
+* [TV shows starring with](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-more-tv-shows-starring-with)
+
+### [Special content](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content)
+
+* [Cast](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-cast)
+* [By DBID](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-item-details-by-dbid)
+* [Parse own JSON](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#parse-own-json-calls-to-the-script)
+* [Seasonal widgets](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#seasonal-widgets)
+* [Jump to letter](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#jump-to-letter)
