@@ -128,6 +128,12 @@ Blurs provided image and saves its path to a window property.
 ## Split value
 Splits a provided value by the set separator to window properties.
 
+**Arguments**
+
+* `value=` (required)
+* `prop=` (required)
+* `separator=` (optional, default splitting is done by lines)
+
 **Example**
 
 `RunScript(script.embuary.helper,action=split,value='$ESCINFO[ListItem.Genre]',separator='" / "',prop=MySplit)`
