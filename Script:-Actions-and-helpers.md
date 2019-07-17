@@ -21,7 +21,7 @@ Plays all content of a container. This is also supported for widgets if a <oncli
 
 **Optional arguments**
 
-* `container=` (container ID)
+* `id=` (container ID)
 * `method=` (shuffle / fromhere)
 
 **Example: Play all items**
