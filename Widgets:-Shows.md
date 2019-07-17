@@ -60,7 +60,7 @@ Example
 
 Picks up to 2 random genres of the item and returns similar items of your library.
 
-## Get media by random genre
+## Get TV shows by random genre
 Example
 
 `plugin://script.embuary.helper/?info=getbygenre&unwatched=True&type=tvshow&tag=HDR`
