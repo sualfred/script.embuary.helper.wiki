@@ -1,5 +1,5 @@
 ## Script
-### [Actions & Helper](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers)
+### [Actions & helper](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers)
 * [Go to path](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#go-to-path)
 * [Play item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-item)
 * [Play SFX sound](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-sfx-sound)
@@ -14,7 +14,7 @@
 * [Check if file exists](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#check-if-file-exists)
 * [Update library item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
 
-### [Change global Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
+### [Change Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
 
 ### [Cinema Mode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode)
 
