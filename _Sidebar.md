@@ -21,7 +21,11 @@
 * [Toggle Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#toggle-kodi-setting-bool)
 * [Disable/enable add-ons](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#enabledisable-add-ons)
 
-### [Cinema Mode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode)
+### [Cinema mode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode)
+
+* [Information](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode#information)
+* [Configuration](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode#configuration)
+* [Calling the cinema mode](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Cinema-mode#calling-the-cinema-mode)
 
 ### [Create dialogs](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs)
 
