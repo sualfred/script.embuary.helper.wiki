@@ -29,6 +29,7 @@ Some skinners may want splitted ListItem values to use them for resource addons.
 * ListItem.Studio
 * ListItem.Country
 * ListItem.Director
+* ListItem.Cast
 
 **Example**
 
