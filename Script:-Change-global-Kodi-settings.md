@@ -1,7 +1,7 @@
-# ATTENTION AND WARNING!
+# ATTENTION AND WARNING
 **Changing global settings affects all skins! You never should do this without the users permssions or without letting the user know!**
 
-In Embuary I've added a simply YES/NO dialog and I inform the users that I highly recommend to change a list of settings to get the best experience in Embuary. So the user has the option to disagree.
+In Embuary I've added a simple YES/NO dialog and I inform the users that I highly recommend to change a list of settings to get the best experience in Embuary. So the user has the option to disagree.
 
 ![](https://i.ibb.co/4mH2sh4/embuary-startup.jpg)
 
