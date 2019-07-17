@@ -152,7 +152,7 @@ Returns `true` if file exists. Otherwise the window property is going to be clea
 
 **Result**
 
-* `Window(home).Property(MyProp)` = true or empty
+`Window(home).Property(MyProp)` = true or empty
 
 ## Set / update library info value via JSON
 Updates a info value of a stored library item. Please check https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
