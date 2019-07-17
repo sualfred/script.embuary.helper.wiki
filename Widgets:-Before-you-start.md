@@ -6,8 +6,9 @@ All movie, TV show and episode listings have special properties available:
 * ListItem.Property(Country.%i)
 * ListItem.Property(Director.%i)
 * ListItem.Property(Writer.%i)
+* ListItem.Property(Cast.%i)
 
-%i = 0, 1, 2 , 3, etc.
+%i = 0, 1, 2 , 3, etc. (max. 30)
 
 Other widgets that are providing information on a single item, like getsimilar, does have a property stored to display the search string:
 * ListItem.Property(searchstring)
