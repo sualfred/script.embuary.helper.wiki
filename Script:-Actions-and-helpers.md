@@ -130,7 +130,7 @@ Splits a provided value by the set separator to window properties.
 
 **Example**
 
-`RunScript(script.embuary.helper,action=split,value='$ESCINFO[ListItem.Genre],separator='" / "',prop=MySplit)`
+`RunScript(script.embuary.helper,action=split,value='$ESCINFO[ListItem.Genre]',separator='" / "',prop=MySplit)`
 
 **Result example**
 
