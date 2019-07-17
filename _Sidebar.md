@@ -1,4 +1,5 @@
-## [Home](https://github.com/sualfred/script.embuary.helper/wiki)
+## Home
+* [Welcome](https://github.com/sualfred/script.embuary.helper/wiki#embuary-helper-script)
 ## Script
 ### [Actions & helper](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers)
 * [Go to path](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#go-to-path)
