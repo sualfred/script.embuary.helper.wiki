@@ -64,6 +64,9 @@
 ## Widgets
 
 ### [Before you start](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start)
+* [Additional properties](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#additional--properties)
+* [Escape special characters](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#escape-special-characters)
+* [Use the widget listing](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#use-the-widget-listing)
 
 ### [Mixed content](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content)
 
