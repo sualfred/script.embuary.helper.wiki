@@ -9,7 +9,7 @@ All movie, TV show and episode listings have special properties available:
 
 %i = 0, 1, 2 , 3, etc.
 
-Other widgets that are providing information on a single item like getsimilar does have a property stored to display the search string:
+Other widgets that are providing information on a single item, like getsimilar, does have a property stored to display the search string:
 * ListItem.Property(searchstring)
 
 ## Special characters like umlauts or commas
