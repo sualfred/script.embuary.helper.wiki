@@ -9,7 +9,7 @@ Example
 
 Returns in progress items.
 
-## Get suggestions based on a watched movies
+## Get suggestions based on watched movies
 Example
 
 `plugin://script.embuary.helper/?info=getsimilar&type=movie&pos=0&tag=HDR`
