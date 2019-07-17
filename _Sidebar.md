@@ -39,6 +39,11 @@
 ## Service
 
 ### [Background blurring](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring)
+* [Before you start](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring#before-you-start)
+* [How it works](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring#how-it-works)
+* [Enable blurring daemon](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring#enable-blurring-daemon)
+* [Optional configuration](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring#optional-configuration)
+* [Implementation example](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Background-blurring#a-very-simplified-implementation-example)
 
 ### [Running tasks](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks)
 
