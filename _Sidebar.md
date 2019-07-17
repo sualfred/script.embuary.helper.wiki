@@ -1,5 +1,5 @@
-### Script
-## [Actions & Helper](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers)
+## Script
+### [Actions & Helper](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers)
 * [Go to path](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#go-to-path)
 * [Play item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-item)
 * [Play SFX sound](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#play-sfx-sound)
