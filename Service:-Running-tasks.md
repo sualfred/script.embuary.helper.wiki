@@ -42,7 +42,7 @@ Some skinners may want splitted ListItem values to use them for resource addons.
 Note: It's also available as [script command](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
 
 ## Auto playlist clearing
-Kodi has a stupid bug with dynmaic containers. All widgets, or PlayMedia commands, are using the music playlist no matter if the item that is going to be played is a music or video item. It's a corner case issue, but skinners are having troubles to open the correct playlist window because this behaviour can lead into a filled music and video playlist. That means we have no option to check what is the correct and currently used one.
+Kodi has a stupid bug with dynamic content containers. All widgets, or PlayMedia commands, are using the music playlist no matter if the item that is going to be played is a music or video item. It's a corner case issue, but skinners are having troubles to open the correct playlist window because this behaviour can lead into a filled music and video playlist. That means we have no option to check what is the correct and currently used one.
 
 The background service offers the option to get rid of this issue by clearing the old existing playlist by listening to the playlist.onadd event. That means a existing video playlist is going to be cleared if a item is going to be added to the music playlist. 
 
