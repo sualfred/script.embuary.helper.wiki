@@ -165,7 +165,7 @@ Updates a info value of a stored library item. Please check https://kodi.wiki/vi
 
 `RunScript(script.embuary.helper,action=setinfo,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType],field=overlay,value=6)`
 
-## Get.txt file content
+## Get .txt file content
 
 Store content of a .txt file in a window property.
 
