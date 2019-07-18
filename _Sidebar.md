@@ -65,6 +65,7 @@ _________________
 ## Widgets
 
 ### [Before you start](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start)
+* [Hide a widget while it refreshes](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#hide-a-widget-while-it-refreshes)
 * [Additional properties](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#additional--properties)
 * [Escape special characters](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#escape-special-characters)
 * [Use the widget listing](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#use-the-widget-listing)
