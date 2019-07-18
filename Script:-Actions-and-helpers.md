@@ -173,6 +173,6 @@ Store content of a .txt file in a window property.
 
 `RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036],prop=MyWindowProp)`
 
-##Result##
+**Result**
 
-$INFO[Window(home).Property(MyWindowProp)
+`$INFO[Window(home).Property(MyWindowProp)`
