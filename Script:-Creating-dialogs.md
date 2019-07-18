@@ -15,11 +15,7 @@ Since Kodi dropped the support for changelog.txt it's a pita to maintain the cha
 
 `RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036])`
 
-Another option is to store the text file content to a window property instead of using the textviewer dialog. This is useful if you want to compare the content of ListItem.AddonNews and changelog.txt so you are able to only show a changelog.txt button if it differs from the content of the addon.xml.
-
-**Example call**
-
-`RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036],prop=MyWindowProp)`
+Another option is to [store the text file content in a window property](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-txt-file-content) instead of using the textviewer dialog. This is useful if you want to compare the content of ListItem.AddonNews and changelog.txt so you are able to only show a changelog.txt button if it differs from the content of the addon.xml.
 
 **Result**
 
