@@ -13,6 +13,7 @@
 * [Split value](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#split-value)
 * [Check if file exists](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#check-if-file-exists)
 * [Update library item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
+* [Get .txt file content](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-txt-file-content)
 
 ### [Change Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
 * [Attention & warning](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#attention-and-warning)
