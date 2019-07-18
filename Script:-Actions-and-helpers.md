@@ -164,3 +164,15 @@ Returns `true` if file exists. Otherwise the window property is going to be clea
 Updates a info value of a stored library item. Please check https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
 
 `RunScript(script.embuary.helper,action=setinfo,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType],field=overlay,value=6)`
+
+## Get.txt file content
+
+Store content of a .txt file in a window property.
+
+**Example**
+
+`RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036],prop=MyWindowProp)`
+
+##Result##
+
+$INFO[Window(home).Property(MyWindowProp)
