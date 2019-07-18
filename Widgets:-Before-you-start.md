@@ -1,7 +1,7 @@
 ## Refresh widgets
 The service part provides a window property to force containers to refresh (see: [auto refresh widgets](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-refresh-widgets))
 
-## Bypass Kodi caching
+## Hide a widget while it refreshes
 Attention: skin hack. By adding `&clearprop=` as argument for the container, it will fill a window property when it's going to be loaded and clears it once everything is in place. This is might be useful if you want to show a different itemlayout during `Container.Update`.
 
 **Example**
