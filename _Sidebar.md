@@ -14,7 +14,7 @@
 * [Check if file exists](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#check-if-file-exists)
 * [Update library item](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
 * [Get .txt file content](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-txt-file-content)
-* [Get system locale]( ## Get .txt file content  Store content of a .txt file in a window property.  **Example**  `RunScript(script.embuary.helper,action=txtfile,path=special://skin/changelog.txt,header=$LOCALIZE[24036],prop=MyWindowProp)`  **Result**  `$INFO[Window(home).Property(MyWindowProp)`)
+* [Get system locale](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-system-locale)
 
 ### [Change Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
 * [Attention & warning](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#attention-and-warning)
