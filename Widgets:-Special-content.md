@@ -13,6 +13,26 @@ Example 2
 
 Returns the cast of a item. The listing has no <onclick> command set so skinners can use what ever they want by adding their own commands to the list container.
 
+## Get resource addon images by string
+Example 1
+
+`plugin://script.embuary.helper/?info=getresourceimages&addon=resource.images.actorart&string='$ESCINFO[ListItem.Cast]''`
+
+Example 2
+
+`plugin://script.embuary.helper/?info=getresourceimages&addon=resource.images.studios.white&separator='" / "'&string='$ESCINFO[ListItem.Studio]'`
+
+**Explanation**
+* addon = required, the resource addon that should be used
+* string = required, the string that needs to be splitted (eg: ListItem.Cast, ListItem.Genre, ListItem.Country, etc.)
+* separator = optional, by default it is splitting by line
+
+Crawls all available resource images (.png), then splits the provided string and after that it's going to add all available resources images as ListItem. If no resource image is available for a string value, it will be skipped.
+
+**ListItem values**
+* ListItem.Label = splitted value of the string (eg "Paul Walker")
+* ListItem.Icon = image path (eg "resource://resource.images.actorart/Paul Walker.png")
+
 ## Get item details by DBID
 Example
 
