@@ -175,7 +175,7 @@ Store content of a .txt file in a window property.
 
 **Result**
 
-`$INFO[Window(home).Property(MyWindowProp)`
+`Window(home).Property(MyWindowProp)`
 
 ## Get system locale
 
@@ -185,4 +185,4 @@ Stores the system locale in short form as windows property. Example results: DE,
 
 **Result**
 
-`$INFO[Window(home).Property(SystemLocale)]`
+`Window(home).Property(SystemLocale)`
