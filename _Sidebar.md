@@ -103,7 +103,7 @@ _________________
 
 * [Cast](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-cast)
 * [Get resource image by string](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-resource-addon-images-by-string)
-* [By DBID](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-item-details-by-dbid)
+* [Get item details by DBID](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-item-details-by-dbid)
 * [Parse own JSON](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#parse-own-json-calls-to-the-script)
 * [Seasonal widgets](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#seasonal-widgets)
 * [Jump to letter](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#jump-to-letter)
