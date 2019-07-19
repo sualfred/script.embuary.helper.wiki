@@ -185,4 +185,4 @@ Stores the system locale in short form as windows property. Example results: DE,
 
 **Result**
 
-`$INFO[Window(home).Property(SystemLocale)`
+`$INFO[Window(home).Property(SystemLocale)]`
