@@ -17,18 +17,26 @@ Example
 **Explanation**
 * tag = optional, additional filter option to filter by library tag 
 
-Returns a listing with the first unwatched or in progress episode of watched TV shows.
-
 ## Get recently updated TV shows
-Example
+
+**Based on partly or unwatched shows**
 
 `plugin://script.embuary.helper/?info=getnewshows&tag=HDR`
 
+Recently added episodes based on unwatched or in progress shows. Episodes will be grouped if more than one unwatched episode is available.
+
+**Based on all shows and date added**
+
+`plugin://script.embuary.helper/?info=getnewshows&showall=true&tag=HDR`
+
+All recently added episodes. Watched state is ignored and only items added of the same date will be grouped.
+
 **Explanation**
 * tag = optional, additional filter option to filter by library tag 
+* showall = optional, true or false (default)
 
-Returns a listing with the most recent added episode if all other episodes of this show are already watched. If more than 1 episode of the updated show is unwatched it will return the show instead.
-Long story short: You will get a mixed result of episodes and TV show folders.
+**Attention**
+This widget returns a listing with mixed episodes and TV show items. Use ListItem.DBType to layout them differently.
 
 ## Get suggestions based on a watched TV show
 Example
