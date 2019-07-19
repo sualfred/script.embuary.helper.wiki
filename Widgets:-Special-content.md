@@ -16,14 +16,14 @@ Returns the cast of a item. The listing has no <onclick> command set so skinners
 ## Get item details by DBID
 Example
 
-`plugin://script.embuary.helper/?info=bydbid&dbid=$INFO[ListItem.DBID]&type=$INFO[ListItem.DBType]`
+`plugin://script.embuary.helper/?info=getbydbid&dbid=$INFO[ListItem.DBID]&type=$INFO[ListItem.DBType]`
 
 Returns a list with only 1 item (the current focused one). Used for skin hacks to easily get properties like ListItem.Property(Genre.0) or ListItem.Property(Country.1) via a hidden list container.
 
 ## Parse own JSON calls to the script
 Example
 
-`plugin://script.embuary.helper/?info=byargs&filter_args={}&sort_args={}&limit=10&tag=HDR`
+`plugin://script.embuary.helper/?info=getbyargs&filter_args={}&sort_args={}&limit=10&tag=HDR`
 
 **Explanation**
 * {} = has to be encoded (https://www.urlencoder.org/). See https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
