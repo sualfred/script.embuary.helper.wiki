@@ -176,3 +176,13 @@ Store content of a .txt file in a window property.
 **Result**
 
 `$INFO[Window(home).Property(MyWindowProp)`
+
+## Get system locale
+
+Stores the system locale in short form as windows property. Example results: DE, EN, CN, etc.
+
+`RunScript(script.embuary.helper,action=getlocale)`
+
+**Result**
+
+`$INFO[Window(home).Property(SystemLocale)`
