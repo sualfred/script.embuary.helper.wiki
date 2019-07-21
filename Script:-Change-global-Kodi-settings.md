@@ -35,6 +35,32 @@ Toggles a Kodi setting bool from True to False or reversed. For reference please
 
 `RunScript(script.embuary.helper,action=togglekodisetting,setting=filelists.showparentdiritems)`
 
+## Get Kodi setting
+Gets a Kodi setting and stores the value to a window property. For reference please check `guisettings.xml` in the Kodi userdata folder.
+
+**Example call with Kodi set to Region 'Australia (12h)'**
+
+`RunScript(script.embuary.helper,action=getkodisetting,setting=locale.country)`
+
+**Result**
+
+`Window(home).property(locale.country)` = Australia (12h)
+
+**Example call with Kodi set to Region 'Australia (12h)'**
+
+`RunScript(script.embuary.helper,action=getkodisetting,setting=locale.country,strip=timeformat)`
+
+**Result**
+
+`Window(home).property(locale.country)` = Australia
+
+## Toggle Kodi setting bool
+Toggles a Kodi setting bool from True to False or reversed. For reference please check `guisettings.xml` in the Kodi userdata folder.
+
+**Example call**
+
+`RunScript(script.embuary.helper,action=togglekodisetting,setting=filelists.showparentdiritems)`
+
 ## Enable/disable add-ons
 Offers the option to disable or enable add-ons by skin. It's possible to change it for multiple add-ons at once by splitting them with `+`.
 
