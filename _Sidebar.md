@@ -20,6 +20,7 @@
 * [Attention & warning](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#attention-and-warning)
 * [Auto font change](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#auto-font-change-based-on-locales)
 * [Set Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#set-kodi-setting)
+* [Get Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#get-kodi-setting)
 * [Toggle Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#toggle-kodi-setting-bool)
 * [Disable/enable add-ons](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#enabledisable-add-ons)
 
