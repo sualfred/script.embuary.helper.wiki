@@ -38,7 +38,7 @@ Toggles a Kodi setting bool from True to False or reversed. For reference please
 ## Get Kodi setting
 Gets a Kodi setting and stores the value to a window property. For reference please check `guisettings.xml` in the Kodi userdata folder.
 
-**Example call with Kodi set to Region 'Australia (12h)'**
+**Example call**
 
 `RunScript(script.embuary.helper,action=getkodisetting,setting=locale.country)`
 
@@ -46,7 +46,7 @@ Gets a Kodi setting and stores the value to a window property. For reference ple
 
 `Window(home).property(locale.country)` = Australia (12h)
 
-**Example call with Kodi set to Region 'Australia (12h)'**
+**Example call with optional time format removal*
 
 `RunScript(script.embuary.helper,action=getkodisetting,setting=locale.country,strip=timeformat)`
 
