@@ -28,13 +28,6 @@ Sets Kodi setting with provided value. For reference please check `guisettings.x
 
 `RunScript(script.embuary.helper,action=setkodisetting,setting=videolibrary.tvshowsselectfirstunwatcheditem,value=1)`
 
-## Toggle Kodi setting bool
-Toggles a Kodi setting bool from True to False or reversed. For reference please check `guisettings.xml` in the Kodi userdata folder.
-
-**Example call**
-
-`RunScript(script.embuary.helper,action=togglekodisetting,setting=filelists.showparentdiritems)`
-
 ## Get Kodi setting
 Gets a Kodi setting and stores the value to a window property. For reference please check `guisettings.xml` in the Kodi userdata folder.
 
