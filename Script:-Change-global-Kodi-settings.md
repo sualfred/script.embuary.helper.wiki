@@ -46,7 +46,7 @@ Gets a Kodi setting and stores the value to a window property. For reference ple
 
 `Window(home).property(locale.country)` = Australia (12h)
 
-**Example call with optional time format removal*
+**Example call with optional time format removal**
 
 `RunScript(script.embuary.helper,action=getkodisetting,setting=locale.country,strip=timeformat)`
 
