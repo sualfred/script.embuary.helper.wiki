@@ -191,6 +191,8 @@ Stores the system locale in short form as windows property. Example results: DE,
 
 A more detailed alternative to Kodi's builtin `AlarmClock()` function.
 
+**Example**
+
 `RunScript(script.embuary.helper,action=settimer,do='"Runscript(...)||Notification(header,message)"',time=5000,delay=100,busydialog=false)`
 
 **Arguments**
