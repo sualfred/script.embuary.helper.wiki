@@ -189,7 +189,7 @@ Stores the system locale in short form as windows property. Example results: DE,
 
 ## Set timer
 
-A more detailed alternative to Kodi's builtin `AlarmClock()` function. _This is not available on Krypton_.
+A more detailed alternative to Kodi's builtin `AlarmClock()` function.
 
 `RunScript(script.embuary.helper,action=settimer,do='"Runscript(...)||Notification(header,message)"',time=5000,delay=100,busydialog=false)`
 
