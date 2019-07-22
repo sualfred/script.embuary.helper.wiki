@@ -186,3 +186,16 @@ Stores the system locale in short form as windows property. Example results: DE,
 **Result**
 
 `Window(home).Property(SystemLocale)`
+
+## Set timer
+
+A more detailed alternative to Kodi's builtin `AlarmClock()` function. _This is not available on Krypton_.
+
+`RunScript(script.embuary.helper,do='"Runscript(...)||Notification(header,message)"',time=5000,delay=100,busydialog=false)`
+
+**Arguments**
+
+* `do=` (required, stores the action(s) that should be executed. Multiple actions can be run by adding `||` as separator)
+* `time=` (optional, default is 50ms. The amount of time to wait before the actions are going to be executed)
+* `delay=` (optional, default is 0ms. Useful if you want to pause between the actions)
+* `busydialog=` (optional, default is true. Shows the busydialog before actions are going to be processed)
