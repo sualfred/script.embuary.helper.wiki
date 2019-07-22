@@ -201,3 +201,24 @@ A more detailed alternative to Kodi's builtin `AlarmClock()` function.
 * `time=` (optional, default is 50ms. The amount of time to wait before the actions are going to be executed)
 * `delay=` (optional, default is 0ms. Useful if you want to pause between the actions)
 * `busydialog=` (optional, default is true. Shows the busydialog before actions are going to be processed)
+
+## Encode / decode string
+
+Encodes/decodes a provided string to a window property.
+
+**Encode**
+
+`RunScript(script.embuary.helper,action=encode,string='"Umlauts & special characters, they always drive me crazy"',prop=MyEncodedString)`
+
+**Decode** 
+
+`RunScript(script.embuary.helper,action=decode,string=Umlauts%20%26%20special%20characters%2C%20they%20always%20drive%20me%20crazy,prop=MyDecodedString)`
+
+**Result**
+
+* `Window(home).Property(MyEncodedString)`
+* `Window(home).Property(MyDecodedString)`
+
+**Arguments**
+* `string=` (required)
+* `prop=` (optional, defaults are `EncodedString` and `DecodedString`)
