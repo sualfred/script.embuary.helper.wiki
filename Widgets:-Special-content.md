@@ -48,6 +48,7 @@ Example
 **Explanation**
 * {} = See https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
 * filter_args = required
+* type  = required (movie,tvshow,episode)
 * sort_args = optional
 * limit = optional
 * tag = optional, additional filter option to filter by library tag 
