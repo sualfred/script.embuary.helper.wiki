@@ -129,7 +129,7 @@ There is no Kodi builtin to get information about the next queued playlist item 
 * Window(home).Property(VideoPlayer.Next.DBType)
 * Window(home).Property(VideoPlayer.Next.DBID)
 * Window(home).Property(VideoPlayer.Next.Year)
-* Window(home).Property(VideoPlayer.Next.Art(thumbnail))
+* Window(home).Property(VideoPlayer.Next.Art(thumb))
 * Window(home).Property(VideoPlayer.Next.Art(fanart))
 * Window(home).Property(VideoPlayer.Next.Art(poster))
 * Window(home).Property(VideoPlayer.Next.Art(tvshow.poster))
