@@ -43,10 +43,10 @@ Returns a list with only 1 item (the current focused one). Used for skin hacks t
 ## Parse own JSON calls to the script
 Example
 
-`plugin://script.embuary.helper/?info=getbyargs&filter_args={}&sort_args={}&limit=10&tag=HDR`
+`plugin://script.embuary.helper/?filter_args='"{"field": "playcount", "operator": "lessthan", "value": "1"}"'&info=getbyargs&sort_args='"{"order": "ascending", "method": "title"}"'&tag=HDR&type=movie`
 
 **Explanation**
-* {} = has to be encoded (https://www.urlencoder.org/). See https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
+* {} = See https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
 * filter_args = required
 * sort_args = optional
 * limit = optional
