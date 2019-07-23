@@ -112,4 +112,33 @@ This feature forces Kodi to switch to fullscreen when playback is going to be st
 
 `Skin.ToggleSetting(StartPlayerFullscreen)`
 
+## Next item of video playlist
+There is no Kodi builtin to get information about the next queued playlist item of the video player. This monitor gets rid of this issue and stores nearly all available info labels as window property. The info labels get fetched automatically and there is no need to activate this feature.
+
+**Available properties (if information exists)**
+* Window(home).Property(VideoPlayer.Next.Title)
+* Window(home).Property(VideoPlayer.Next.TVShowTitle)
+* Window(home).Property(VideoPlayer.Next.Season)
+* Window(home).Property(VideoPlayer.Next.Episode)
+* Window(home).Property(VideoPlayer.Next.Tagline)
+* Window(home).Property(VideoPlayer.Next.Rating)
+* Window(home).Property(VideoPlayer.Next.UserRating)
+* Window(home).Property(VideoPlayer.Next.Duration) _returns HH:MM:SS_
+* Window(home).Property(VideoPlayer.Next.Duration(m)) _returns minutes_
+* Window(home).Property(VideoPlayer.Next.Duration(s)) _returns seconds_
+* Window(home).Property(VideoPlayer.Next.DBType)
+* Window(home).Property(VideoPlayer.Next.DBID)
+* Window(home).Property(VideoPlayer.Next.Year)
+* Window(home).Property(VideoPlayer.Next.Art(thumbnail))
+* Window(home).Property(VideoPlayer.Next.Art(fanart))
+* Window(home).Property(VideoPlayer.Next.Art(poster))
+* Window(home).Property(VideoPlayer.Next.Art(tvshow.poster))
+* Window(home).Property(VideoPlayer.Next.Art(clearart))
+* Window(home).Property(VideoPlayer.Next.Art(tvshow.clearart))
+* Window(home).Property(VideoPlayer.Next.Art(landscape))
+* Window(home).Property(VideoPlayer.Next.Art(tvshow.landscape))
+* Window(home).Property(VideoPlayer.Next.Art(clearlogo))
+* Window(home).Property(VideoPlayer.Next.Art(tvshow.clearlogo))
+* Window(home).Property(VideoPlayer.Next.Art(banner))
+* Window(home).Property(VideoPlayer.Next.Art(tvshow.banner))
 
