@@ -64,6 +64,7 @@ _________________
 * [Channel logo of playing recording](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-the-channel-logo-for-the-current-playing-recording)
 * [Artist and album artworks for music playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-artist-and-album-artworks-for-music-playback)
 * [Auto fullscreen on playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-fullscreen-on-playback)
+* [Next item of video playlist](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#next-item-of-video-playlist)
 
 _________________
 ## Widgets
