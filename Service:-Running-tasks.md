@@ -16,7 +16,7 @@ The script is calling the database in a interval to get a random set of 40 movie
 * `$INFO[Window(home).Property(EmbuaryBackgroundVideos)]` (mix of movies + TV shows)
 * `$INFO[Window(home).Property(EmbuaryBackgroundMovies)]` (movies)
 * `$INFO[Window(home).Property(EmbuaryBackgroundTVShows)]` (TV shows)
-* `$INFO[Window(home).Property(EmbuaryBackgroundMusic)]` (mix of all)
+* `$INFO[Window(home).Property(EmbuaryBackgroundMusic)]` (artists)
 
 **Note:** The 10s interval can be adjusted in the addon config and skinners also can override this value by using a skin setting, eg:
 
