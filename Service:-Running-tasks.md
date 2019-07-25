@@ -9,12 +9,18 @@ This can easily be done by calling:
 `RunScript(script.embuary.helper,action=restartservice)`
 
 ## Global random background images
-The script is calling the database to get a random set of 20 movie and 20 TV show fanarts in a interval of 10 minutes.
-The background image is going to be stored in a window property.
+The script is calling the database in a interval to get a random set of 40 movie, 40 TV show and 40 artist fanarts. These background images are going to be stored in window propertyies, which are changing every 10s. 
 
-`$INFO[Window(home).Property(EmbuaryBackground)]`
+**Available properties**
+* `$INFO[Window(home).Property(EmbuaryBackground)]` (mix of all)
+* `$INFO[Window(home).Property(EmbuaryBackgroundVideos)]` (mix of movies + TV shows)
+* `$INFO[Window(home).Property(EmbuaryBackgroundMovies)]` (movies)
+* `$INFO[Window(home).Property(EmbuaryBackgroundTVShows)]` (TV shows)
+* `$INFO[Window(home).Property(EmbuaryBackgroundMusic)]` (mix of all)
 
-**Note:** This property will be refreshed with another random image of the collected set after 30s.
+**Note:** The 10s interval can be adjusted in the addon settings and skinners also can override this setting by using a skin setting, eg:
+
+'Skin.String(BackgroundInterval,40)
 
 ## Simple focus monitor
 Some skinners may want splitted ListItem values to use them for resource addons. The service has implemented a simple focus monitor to get this job done for you, but it's disabled by default (expensive and slow).
