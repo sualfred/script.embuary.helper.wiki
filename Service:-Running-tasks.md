@@ -20,7 +20,7 @@ The script is calling the database in a interval to get a random set of 40 movie
 
 **Note:** The 10s interval can be adjusted in the addon settings and skinners also can override this setting by using a skin setting, eg:
 
-'Skin.String(BackgroundInterval,40)
+'Skin.String(BackgroundInterval,40)`
 
 ## Simple focus monitor
 Some skinners may want splitted ListItem values to use them for resource addons. The service has implemented a simple focus monitor to get this job done for you, but it's disabled by default (expensive and slow).
