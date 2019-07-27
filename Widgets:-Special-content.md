@@ -39,9 +39,8 @@ Example
 `plugin://script.embuary.helper/?info=getbydbid&dbid=$INFO[ListItem.DBID]&type=$INFO[ListItem.DBType]`
 
 Returns a list with only 1 item (the current focused one). Used for skin hacks to easily get properties like ListItem.Property(Genre.0) or ListItem.Property(Country.1) via a hidden list container.
-This "1-item-widget" also returns all available extra ratings and votes. 
 
-See ['Additional properties'](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Before-you-start#additional-properties).
+Also useful if you want to get ListItem.Rating(foo), because Kodi only returns them in the info dialog.
 
 ## Parse own JSON calls to the script
 Example
