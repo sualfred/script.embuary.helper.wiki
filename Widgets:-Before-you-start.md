@@ -1,7 +1,10 @@
 ## Refresh widgets
 The service part provides a window property to force containers to refresh (see: [auto refresh widgets](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-refresh-widgets))
 
-## Additional splitted properties
+## Additional properties
+
+**Splitted values**
+
 All movie, TV show and episode listings have special properties available:
 * ListItem.Property(Genre.%i)
 * ListItem.Property(Studio.%i)
@@ -12,12 +15,15 @@ All movie, TV show and episode listings have special properties available:
 
 %i = 0, 1, 2 , 3, etc. (max. 30)
 
-## Additional rating properties
+**Multiple ratings**
+
 Valid for all movies, TV shows and episodes with multiple ratings available.
 * ListItem.Property(Rating(%s))
 * ListItem.Property(Votes(%s))
 
 %s = Depends on what and how it's stored to your database. Examples are "default", "rottentomatoes", "tmdb", etc.
+
+**"Widget is based on XYZ"**
 
 Other widgets that are providing information on a single item, like getsimilar, does have a property stored to display the search string:
 * ListItem.Property(searchstring)
