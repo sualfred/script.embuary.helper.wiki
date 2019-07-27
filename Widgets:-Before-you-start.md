@@ -15,14 +15,6 @@ All movie, TV show and episode listings have special properties available:
 
 %i = 0, 1, 2 , 3, etc. (max. 30)
 
-**Multiple ratings**
-
-Valid for all movies, TV shows and episodes with multiple ratings available.
-* ListItem.Property(Rating(%s))
-* ListItem.Property(Votes(%s))
-
-%s = Depends on what and how it's stored to your database. Examples are "default", "rottentomatoes", "tmdb", etc.
-
 **"Widget is based on XYZ"**
 
 Other widgets that are providing information on a single item, like getsimilar, does have a property stored to display the search string:
