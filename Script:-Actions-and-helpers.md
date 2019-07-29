@@ -222,3 +222,18 @@ Encodes/decodes a provided string to a window property.
 **Arguments**
 * `string=` (required)
 * `prop=` (optional, defaults are `EncodedString` and `DecodedString`)
+
+## Calculate
+Performs simple math operations and stores the restult to a property.
+
+**Example**
+
+`RunScript(script.embuary.helper,action=calc,do='"(10 + 5) / 2"',prop=MyResult)`
+
+**Result**
+
+* `Window(home).Property(MyResult)` = `7.5`
+
+**Arguments**
+* `do=` (math operation wrapped in `'" "'`)
+* `prop=` (optional, default is `CalcResult`)
