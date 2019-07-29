@@ -232,7 +232,7 @@ Performs simple math operations and stores the restult to a property.
 
 **Result**
 
-* `Window(home).Property(MyResult)` = `7.5`
+`Window(home).Property(MyResult)` = `7.5`
 
 **Arguments**
 * `do=` (math operation wrapped in `'" "'`)
