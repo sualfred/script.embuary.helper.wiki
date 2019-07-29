@@ -17,6 +17,7 @@
 * [Get system locale](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-system-locale)
 * [Set timer](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set-timer)
 * [Encode/decode string](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#encode--decode-string)
+* [Calculate](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#calculate)
 
 ### [Change Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
 * [Attention & warning](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#attention-and-warning)
