@@ -108,7 +108,7 @@ The service tries to find the correct channel logo by the channel name and fills
 `<texture>$INFO[Window(home).Property(Player.ChannelLogo)]</texture>`
 
 ## Get artist and album artworks for music playback
-The script automatically adds artworks to the currently playing song if some of them are missing (like discart of the album).
+The script automatically adds artworks to the currently playing song if some of them are missing (like discart of the album). This is usually the case if the a song is going to be played from a widget outside of the music database.
 This is happen automatically and needs no further implementation.
 
 ## Auto fullscreen on playback
