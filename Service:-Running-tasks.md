@@ -2,6 +2,8 @@
 This script is running different tasks to communicate to functions on events or give features to the Embuary skin.
 Some of this things are might be useful to be used on other skins as well.
 
+Note: The background and player monitor services can be disabled in the add-on settings.
+
 ## Restarting the service
 Some features, like the background blurring daemon, require a service restart after they were enabled.
 This can easily be done by calling:
