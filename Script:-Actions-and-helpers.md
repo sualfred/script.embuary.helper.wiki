@@ -237,3 +237,18 @@ Performs simple math operations and stores the restult to a property.
 **Arguments**
 * `do=` (math operation wrapped in `'" "'`)
 * `prop=` (optional, default is `CalcResult`)
+
+## Get add-on setting
+Stores an add-on setting to a window property.
+
+**Example**
+
+`RunScript(script.embuary.helper,action=getaddonsetting,addon=plugin.video.embycon,setting=group_movies)`
+
+**Result**
+
+`Window(home).Property(plugin.video.embycon-group_movies)` = `true`
+
+**Arguments**
+* `addon=` (the addon ID)
+* `setting=` (the setting - take a look at the settings.xml of the addon in the addon_data folder)
