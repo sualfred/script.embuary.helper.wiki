@@ -276,7 +276,7 @@ example.xml
 
 In your extras folder. Just create custom library nodes for your skin and store them in `special://skin/extras/nodes/`.
 
-**Active the nodes**
+**Activate the nodes**
 
 `RunScript(script.embuary.helper,action=copyskinnodes)`
 
