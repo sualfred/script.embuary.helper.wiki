@@ -257,6 +257,21 @@ Stores an add-on setting to a window property.
 All xsp nodes or smartplaylists are having a window history. Sometimes it's required to open the TV show listing for example, but a previous window history is causing the episode view of a show instead of showing all titles. The only way to work around this behaviour is to point directly to a library xml node. A good example is `ActivateWindow(videos,library://video/tvshows/titles.xml,return)`. This forces the TV show title listing no matter what is in the history cache of Kodi.
 A downside of this is, that in the example from above settings like "Show empty TV shows" are ignored. Easy solution: Make your own library node and ship them together with the skin.
 
+**Example for a custom node**
+example.xml
+```
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<node type="filter">
+	<label>All non-empty TV Shows</label>
+	<icon>DefaultTVShowTitle.png</icon>
+	<content>tvshows</content>
+	<order direction="ascending">sorttitle</order>
+	<rule field="numepisodes" operator="greaterthan">
+		<value>0</value>
+	</rule>
+</node>
+```
+
 **Where to store?**
 
 In your extras folder. Just create custom library nodes for your skin and store them in `special://skin/extras/nodes/`.
@@ -269,5 +284,5 @@ This will copy your skin nodes to the userdata/library folder. Please note that 
 
 **Linking a node (example)**
 
-`<onlick>ActivateWindow(videos,library://skin.embuary-leia/tvshows.xml,return)</onclick>`
+`<onlick>ActivateWindow(videos,library://skin.embuary-leia/example.xml,return)</onclick>`
 
