@@ -19,6 +19,7 @@
 * [Encode/decode string](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#encode--decode-string)
 * [Calculate](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#calculate)
 * [Get add-on setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-add-on-setting)
+* [Provide own custom library nodes](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#provide-own-custom-library-nodes)
 
 ### [Change Kodi setting](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings)
 * [Attention & warning](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Change-global-Kodi-settings#attention-and-warning)
