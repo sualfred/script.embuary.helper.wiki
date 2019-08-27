@@ -98,3 +98,29 @@ Note: The visiblity is controlled by a skin. So it's recommended to only display
 <content>plugin://script.embuary.helper/?info=jumptoletter&amp;showall=false&amp;reload=$INFO[Container.NumItems]</content>
 </control>
 ```
+## Get path statistics
+Example 1 (skinshortcuts or any other node based on another container)
+
+`plugin://script.embuary.helper/?info=getpathstats&amp;path=$INFO[Container(100).ListItem.Property(path)]&amp;prefix=test'`
+
+Example 2 (hardcoded path)
+
+`plugin://script.embuary.helper/?info=getpathstats&amp;path='"special://profile/playlists/video/myplaylist.xsp"'&amp;prefix=test'`
+
+**Explanation**
+* path = video item path (playlist, library node, etc)
+* prefix = optional (default is "Stats")
+
+Doesn't really return widget items, but sets window properties with stats of the provided path. Useful if you want to provide some stats for nerds on your home screen based on the focused main menu item that links to a video library or playlist.
+
+**Filled window properties**
+* Window(Home).Property(test_watched)
+* Window(Home).Property(test_count)
+* Window(Home).Property(test_TVShowCount)
+* Window(Home).Property(test_InProgress)
+* Window(Home).Property(test_Unwatched)
+* Window(Home).Property(test_Episodes)
+* Window(Home).Property(test_WatchedEpisodes)
+* Window(Home).Property(test_UnwatchedEpisodes)
+
+
