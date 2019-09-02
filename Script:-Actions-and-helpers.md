@@ -163,7 +163,7 @@ Returns `true` if file exists. Otherwise the window property is going to be clea
 ## Set / update library info value via JSON
 Updates a info value of a stored library item. Please check https://kodi.wiki/view/JSON-RPC_API/v9 for reference.
 
-`RunScript(script.embuary.helper,action=setinfo,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType],field=overlay,value=6)`
+`RunScript(script.embuary.helper,action=setinfo,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType],field=playcount,value=0)`
 
 ## Get .txt file content
 
