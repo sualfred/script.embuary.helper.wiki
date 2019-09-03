@@ -20,6 +20,8 @@ Example
 Returns movie and show suggestions based on a random genre of your library
 
 ## Get more items of actor
+Example
+
 Movies based on a random actor of DBID item
 
 `plugin://script.embuary.helper/?info=getitemsbyactor&type=tvshow&dbid=$INFO[ListItem.DBID]&content=movie`
