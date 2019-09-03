@@ -19,9 +19,7 @@ Example
 
 Returns movie and show suggestions based on a random genre of your library
 
-## Get more items of actor
-
-**By random actor**
+## Get more items of random actor
 
 Examples
 
@@ -38,7 +36,12 @@ Movies and TV shows based on a random actor of DBID item
 * type = required
 * content = optional (tvshow or movie)
 
-**By given actor**
+**Available item properties**
+* ListItem.Property(searchstring) = Actor
+
+Picks a random person from the first 4 actor values of the library item (mostly the main cast) and returns other items with this actor. By default the listing contains movies and TV shows.
+
+## Get more items by given actor
 
 Examples
 
@@ -58,4 +61,4 @@ Movies and TV shows based on a given actor name
 **Available item properties**
 * ListItem.Property(searchstring) = Actor
 
-Uses a given actor name or picks a random person from the first 4 actor values of the library item (mostly the main cast) and returns other items with this actor. By default the listing contains movies and TV shows.
+Uses a given person name and returns other items with this actor. By default the listing contains movies and TV shows.
