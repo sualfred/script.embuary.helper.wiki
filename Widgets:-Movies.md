@@ -76,17 +76,3 @@ Example
 * ListItem.Property(searchstring) = Director
 
 Returns a list of available movies that are directed by the same directors.
-
-## Get more movies starring with
-Example
-
-`plugin://script.embuary.helper/?info=getitemsbyactor&type=movie&dbid=$INFO[ListItem.DBID]`
-
-**Explanation**
-* dbid = required
-* type = required
-
-**Available item properties**
-* ListItem.Property(searchstring) = Actor
-
-Picks a random person from the first 4 actor values of the library item (mostly the main cast) and returns other movies with this actor.
