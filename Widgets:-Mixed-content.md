@@ -29,19 +29,26 @@ Movies and TV shows based on a random actor of DBID item
 `plugin://script.embuary.helper/?info=getitemsbyactor&type=tvshow&dbid=$INFO[ListItem.DBID]`
 
 **Explanation**
-* dbid = required
+* dbid = required (the DBID item will be exluded from the results)
 * type = required
 * content = optional (tvshow or movie)
 
-Movies and TV shows based on a random actor of DBID item
+Example 2
 
-`plugin://script.embuary.helper/?info=getitemsbyactor&label=tvshow&dbid=$INFO[ListItem.DBID]&content=movie`
+TV shows based on a given actor name excluding a given TV show
+
+`plugin://script.embuary.helper/?info=getitemsbyactor&label=$INFO[Container(50).ListItem.Label]&exclude=$INFO[ListItem.TVShowTitle]&content=tvshow`
+
+Movies and TV shows based on a given actor name
+
+`plugin://script.embuary.helper/?info=getitemsbyactor&label='"Bruce Willis"'`
 
 **Explanation**
-* dbid = required
-* type = required
+* label = required (actor name)
+* exclude = optional (exclude a movie or TV show by title)
+* content = optional (tvshow or movie)
 
 **Available item properties**
 * ListItem.Property(searchstring) = Actor
 
-Picks a random person from the first 4 actor values of the library item (mostly the main cast) and returns other movies with this actor.
+Uses a given actor name or picks a random person from the first 4 actor values of the library item (mostly the main cast) and returns other items with this actor. By default the listing contains movies and TV shows.
