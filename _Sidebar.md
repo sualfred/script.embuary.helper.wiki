@@ -80,6 +80,8 @@ _________________
 
 * [In progress media](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content#get-in-progress-media)
 * [Media by random genre](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content#get-media-by-random-genre)
+* [Get more items of random actor](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content#get-more-items-of-random-actor)
+* [Get more items by given actor](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Mixed-content#get-more-items-by-given-actor)
 
 ### [Movies](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies)
 
@@ -89,7 +91,6 @@ _________________
 * [Movies by random genre](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-movies-by-random-genre)
 * [Movie genres](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-movie-genres)
 * [Directed by](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-directed-by)
-* [Movies starring with](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Movies#get-more-movies-starring-with)
 
 ### [TV shows](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows)
 
@@ -102,7 +103,6 @@ _________________
 * [Seasons of TV show](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-seasons-of-tv-show)
 * [Episodes of seasons](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-episodes-of-season)
 * [TV show genres](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-tv-show-genres)
-* [TV shows starring with](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Shows#get-more-tv-shows-starring-with)
 
 ### [Special content](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content)
 
