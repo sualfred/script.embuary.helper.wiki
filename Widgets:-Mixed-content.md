@@ -20,7 +20,10 @@ Example
 Returns movie and show suggestions based on a random genre of your library
 
 ## Get more items of actor
-Example
+
+**By random actor**
+
+Examples
 
 Movies based on a random actor of DBID item
 
@@ -35,7 +38,9 @@ Movies and TV shows based on a random actor of DBID item
 * type = required
 * content = optional (tvshow or movie)
 
-Example 2
+**By given actor**
+
+Examples
 
 TV shows based on a given actor name excluding a given TV show
 
