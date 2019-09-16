@@ -68,6 +68,7 @@ _________________
 * [Artist and album artworks for music playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#get-artist-and-album-artworks-for-music-playback)
 * [Auto fullscreen on playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-fullscreen-on-playback)
 * [Next item of video playlist](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#next-item-of-video-playlist)
+* [Player artwork dimension and aspect ratio](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#player-artwork-dimension-and-aspect-ratio)
 
 _________________
 ## Widgets
