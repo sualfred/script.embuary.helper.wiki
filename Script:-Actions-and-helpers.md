@@ -253,3 +253,20 @@ Stores an add-on setting to a window property.
 * `addon=` (the addon ID)
 * `setting=` (the setting - take a look at the settings.xml of the addon in the addon_data folder)
 
+## Image dimension and aspect ratio
+Returns width, height and aspect ratio of provided image path.
+
+**Example**
+
+`RunScript(script.embuary.helper,action=imginfo,img=$INFO[ListItem.Icon],prop=MyImage)`
+
+**Result**
+
+* `Window(home).Property(MyImage.width)` = width
+* `Window(home).Property(MyImage.height)` = height
+* `Window(home).Property(MyImage.ar)` = aspect ratio (eg: 1.78)
+
+**Arguments**
+* `img=` (the image)
+* `prop=` (optional, default is `img`)
+
