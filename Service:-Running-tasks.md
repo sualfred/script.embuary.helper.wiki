@@ -150,3 +150,19 @@ There is no Kodi builtin to get information about the next queued playlist item 
 * Window(home).Property(VideoPlayer.Next.Art(banner))
 * Window(home).Property(VideoPlayer.Next.Art(tvshow.banner))
 
+## Player artwork dimension and aspect ratio
+Stores width, height and aspect ratio of the most common player artwork info labels in window properties.
+
+**Available properties**
+* `$INFO[Window(home).Property(Player.Icon.width)]` (width)
+* `$INFO[Window(home).Property(Player.Icon.height)]` (height)
+* `$INFO[Window(home).Property(Player.Icon.ar)]` (aspect ratio)
+* `$INFO[Window(home).Property(Player.Art(poster).width)]` (width)
+* `$INFO[Window(home).Property(Player.Art(poster).height)]` (height)
+* `$INFO[Window(home).Property(Player.Art(poster).ar)]` (aspect ratio)
+* `$INFO[Window(home).Property(Player.Art(tvshow.poster).width)]` (width)
+* `$INFO[Window(home).Property(Player.Art(tvshow.poster).height)]` (height)
+* `$INFO[Window(home).Property(Player.Art(tvshow.poster).ar)]` (aspect ratio)
+* `$INFO[Window(home).Property(Pvr.EPGEventIcon.width)]` (width)
+* `$INFO[Window(home).Property(Pvr.EPGEventIcon.height)]` (height)
+* `$INFO[Window(home).Property(Pvr.EPGEventIcon.ar)]` (aspect ratio)
