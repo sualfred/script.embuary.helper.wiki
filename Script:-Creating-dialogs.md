@@ -18,11 +18,10 @@ Since Kodi dropped the support for changelog.txt it's a pita to maintain the cha
 Another option is to [store the text file content in a window property](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#get-txt-file-content) instead of using the textviewer dialog. This is useful if you want to compare the content of ListItem.AddonNews and changelog.txt so you are able to only show a changelog.txt button if it differs from the content of the addon.xml.
 
 ## Select dialog
-Creates a select dialog with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item.
+Creates a select dialog with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item. `||` can be replaced by adding an additonal argument called `splitby=`. This is useful if you want to combine multiple select dialogs, because each one would require a own action divider. 
 
-Up to 30 select items are supported.
-
-**Example call**
+**Example: Regular call**
+Note: Up to 30 select items are supported.
 
 ```
 <onclick>SetProperty(Dialog.1.Label,First element label)</onclick>
@@ -30,6 +29,13 @@ Up to 30 select items are supported.
 <onclick>SetProperty(Dialog.2.Label,Second element label)</onclick>
 <onclick>SetProperty(Dialog.2.BuiltIn,ClearProperty(Foo,home)||SetProperty(Foo,bar,home)</onclick>
 <onclick>RunScript(script.embuary.helper,action=createselect,header=This is my heading)</onclick>
+```
+
+**Example: Split value and create select dialog based on values**
+
+```
+<onclick>SetProperty(Dialog.Builtin,ActivateWindow(videos)++Notification(Foo,Bar)</onclick>
+<onclick>RunScript(script.embuary.helper,action=splitandcreateselect,header='"Whatever floats your boat"',items='$ESCINFO[ListItem.Director]',seperator='" / "',splitby='"++"')</onclick>
 ```
 
 ## Textviewer
