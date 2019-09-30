@@ -31,7 +31,7 @@ Note: Up to 30 select items are supported.
 <onclick>RunScript(script.embuary.helper,action=createselect,header=This is my heading)</onclick>
 ```
 
-**Example: Split value and create select dialog based on values**
+**Example: Split string and create select dialog based on values**
 
 ```
 <onclick>SetProperty(Dialog.Builtin,ActivateWindow(videos)++Notification(Foo,Bar)</onclick>
