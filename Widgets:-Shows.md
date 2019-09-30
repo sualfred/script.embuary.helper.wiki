@@ -104,9 +104,14 @@ Example 2
 
 `plugin://script.embuary.helper/?info=getseasonepisodes&title='$ESCINFO[ListItem.TvShowTitle]'&season=$INFO[ListItem.Season]`
 
+Example 3
+
+`plugin://script.embuary.helper/?info=getseasonepisodes&dbid=$INFO[ListItem.DBID]&season=$INFO[ListItem.Season]&idtype=episode`
+
 **Explanation**
 * dbid or title = one of them is required
 * season= required
+* idtype = optional (season or episode -> calls TV show data by season or episode id)
 
 Returns all available episodes of a season.
 
