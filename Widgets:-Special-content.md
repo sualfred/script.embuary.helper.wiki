@@ -7,9 +7,14 @@ Example 2
 
 `plugin://script.embuary.helper?info=getcast&type=movie&dbid=$INFO[ListItem.DBID]`
 
+Example 3
+
+`plugin://script.embuary.helper?info=getcast&type=tvshow&dbid=$INFO[ListItem.DBID]&idtype=episode'`
+
 **Explanation**
 * title / dbid = one of them is required
 * type = required (tvshow or movie)
+* idtype = optional (season or episode -> calls TV show data by season or episode id)
 
 Returns the cast of a item. The listing has no <onclick> command set so skinners can use what ever they want by adding their own commands to the list container.
 
