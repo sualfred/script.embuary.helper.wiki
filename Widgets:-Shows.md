@@ -89,9 +89,14 @@ Example 2
 
 `plugin://script.embuary.helper/?info=getseasons&title=$INFO[ListItem.TVShowTitle]&allseasons=false`
 
+Example 3
+
+`plugin://script.embuary.helper/?info=getseasons&dbid=$INFO[ListItem.DBID]&idtype=episode&allseasons=false`
+
 **Explanation**
 * dbid or title = one of them is required
 * allseasons = false/true, to show or hide the "all seasons" item
+* idtype = optional (season or episode -> calls TV show data by season or episode id)
 
 Returns all available season of a TV show
 
