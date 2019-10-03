@@ -131,4 +131,4 @@ Example
 **Available item properties**
 * ListItem.Property(Poster.%i) = random poster of the genre (%i = 0,1,2,3)
 
-Returns all available genres. Each ListItem has 4 posters of each single genre stored as property.
+Returns all available genres. Each ListItem has 4 posters of each single genre stored as property. If PIL is supported it will create a collage thumb automatically and stores the value in ListItem.Art(thumb).
