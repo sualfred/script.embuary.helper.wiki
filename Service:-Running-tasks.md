@@ -155,3 +155,5 @@ To edit the whitelist: `RunScript(script.embuary.helper,action=selecttags)`
 * `$INFO[Window(home).Property(library.tags.%n.type)]` (whitelisted type -> `movies`, `tvshows` or `mixed` if tag exists for both types)
 * `$INFO[Window(home).Property(library.tags]` (whitelisted tags)
 * `$INFO[Window(home).Property(library.tags.all]` (all found tags)
+
+Note: Only 30 props are supported (enough for 99,9% of all setups)
