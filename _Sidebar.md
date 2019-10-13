@@ -58,7 +58,6 @@ _________________
 * [The background service](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#the-background-service)
 * [Restarting the service](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#restarting-the-service)
 * [Global background images](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#global-random-background-images)
-* [Simple focus monitor](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#simple-focus-monitor)
 * [Auto playlist clearing](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-playlist-clearing)
 * [Kodi profile workarounds](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#kodi-user-profile-and-master-lock-issues)
 * [Auto refresh widgets](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-refresh-widgets)
