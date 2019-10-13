@@ -140,3 +140,18 @@ Stores width, height and aspect ratio of the most common player artwork info lab
 * `$INFO[Window(home).Property(Pvr.EPGEventIcon.width)]` (width)
 * `$INFO[Window(home).Property(Pvr.EPGEventIcon.height)]` (height)
 * `$INFO[Window(home).Property(Pvr.EPGEventIcon.ar)]` (aspect ratio)
+
+## Detect and populate library tags
+A task is scanning the video DB for library tags on startup, library scan or cleanup and stores them in window properties. With this info labels skinners have the option to automatically populate hubs based on library tags for example. 
+
+This feature has a whitelisting feature to enable/disable tags you don't want to have populated. 
+Future and new tags can be automatically whitelisted by setting `Skin.SetBool(AutoLibraryTags)`.
+
+To edit the whitelist: `RunScript(script.embuary.helper,action=selecttags)`
+
+**Available properties (if information exists; %n = 0,1,2,...29 )**
+* `$INFO[Window(home).Property(library.tags.%n.title)]` (whitelisted tag name)
+* `$INFO[Window(home).Property(library.tags.%n.id)]` (whitelisted  tag dbid)
+* `$INFO[Window(home).Property(library.tags.%n.type)]` (whitelisted type -> `movies`, `tvshows` or `mixed` if tag exists for both types)
+* `$INFO[Window(home).Property(library.tags]` (whitelisted tags)
+* `$INFO[Window(home).Property(library.tags.all]` (all found tags)
