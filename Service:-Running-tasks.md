@@ -24,32 +24,6 @@ The script is calling the database in a interval to get a random set of 40 movie
 
 `Skin.String(BackgroundInterval,40)`
 
-## Simple focus monitor
-Some skinners may want splitted ListItem values to use them for resource addons. The service has implemented a simple focus monitor to get this job done for you, but it's disabled by default (expensive and slow).
-
-**Enable the focus monitor** (service restart required)
-
-`<onload condition="!Skin.HasSetting(FocusMonitor)">Skin.ToggleSetting(FocusMonitor)</onload>`
-
-**Following info labels are supported:**
-
-* ListItem.Genre
-* ListItem.Studio
-* ListItem.Country
-* ListItem.Director
-* ListItem.Cast
-
-**Example**
-
-`$INFO[ListItem.Genre] = "Action / Crime / Drama"`
-
-**Result**
-* $INFO[Window(home).Property(Genre.0) = "Action"
-* $INFO[Window(home).Property(Genre.1) = "Crime "
-* $INFO[Window(home).Property(Genre.2) = "Drama"
-
-Note: It's also available as [script command](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Actions-and-helpers#set--update-library-info-value-via-json)
-
 ## Auto playlist clearing
 Kodi has a stupid bug with dynamic content containers. All widgets, or PlayMedia commands, are using the music playlist no matter if the item that is going to be played is a music or video item. It's a corner case issue, but skinners are having troubles to open the correct playlist window because this behaviour can lead into a filled music and video playlist. That means we have no option to check what is the correct and currently used one.
 
