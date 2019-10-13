@@ -144,7 +144,7 @@ Stores width, height and aspect ratio of the most common player artwork info lab
 ## Detect and populate library tags
 A task is scanning the video DB for library tags on startup, library scan or cleanup and stores them in window properties. With this info labels skinners have the option to automatically populate hubs based on library tags for example. 
 
-This feature has a whitelisting feature to enable/disable tags you don't want to have populated. 
+This feature has a whitelist to enable/disable tags you don't want to have populated. 
 Future and new tags can be automatically whitelisted by setting `Skin.SetBool(AutoLibraryTags)`.
 
 To edit the whitelist: `RunScript(script.embuary.helper,action=selecttags)`
