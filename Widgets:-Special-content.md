@@ -139,13 +139,14 @@ Doesn't really return widget items, but sets window properties with stats of the
 ## Movie/TV show favourites
 Call
 
-`RunScript(script.embuary.helper,action=togglefav,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType])'`
+`RunScript(script.embuary.helper,action=togglefav,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType])`
 
 Enable context menu item
 
 `Skin.SetBool(EmbuaryFavs)`
 
 **Explanation**
+
 Adds/removes a library tag for movie or a TV show that can be used for showing splitted favourite items.
 Movies will get the library tag `Fav. Kodi Movies` while TV shows will get `Fav. Kodi TV Shows`.
 These tags can be accessed by several addons (like the ones of this script) or with following ?xsp paths:
