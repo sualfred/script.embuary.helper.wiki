@@ -147,7 +147,7 @@ Enable context menu item
 
 **Explanation**
 
-Kodi's internal favourite system is very basic and the content can be everything. There is no built-in function to only show favourite movies or shows. This script feature adds a own favourite system based on library tags (dunno why Kodi isn't doing it by default). It does not manipulate and work with the regular Kodi favourites.
+Kodi's internal favourite system is very basic and the content can be everything. There is no built-in function to only show favourite movies or shows. This script feature adds a own favourite system based on library tags (dunno why Kodi isn't doing it by default). It does not manipulate and does not work with the regular Kodi favourites.
 
 Movies will get the library tag `Fav. Kodi Movies` while TV shows will get `Fav. Kodi TV Shows`.
 These tags can be accessed by several addons (like the widgets of this script), the library video node editor or with following ?xsp paths:
