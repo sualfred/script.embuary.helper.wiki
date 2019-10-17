@@ -138,9 +138,11 @@ Doesn't really return widget items, but sets window properties with stats of the
 
 ## Movie/TV show favourites
 Call
+
 `RunScript(script.embuary.helper,action=togglefav,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType])'`
 
 Enable context menu item
+
 `Skin.SetBool(EmbuaryFavs)`
 
 **Explanation**
