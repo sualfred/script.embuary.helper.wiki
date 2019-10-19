@@ -47,6 +47,9 @@ Returns a list with only 1 item (the current focused one). Used for skin hacks t
 
 Also useful if you want to get ListItem.Rating(foo), because Kodi only returns them in the info dialog.
 
+Note:
+If content type is `episode`, it will store the season label in `ListItem.Property(season_label)`.
+
 ## Parse own JSON calls to the script
 Example
 
