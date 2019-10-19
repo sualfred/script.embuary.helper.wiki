@@ -98,7 +98,7 @@ Example 3
 * allseasons = false/true, to show or hide the "all seasons" item
 * idtype = optional (season or episode -> calls TV show data by season or episode id)
 
-Returns all available season of a TV show
+Returns all available season of a TV show. If the season has a own label (instead of Season $n), it will be stored in `ListItem.Property(season_label)`.
 
 ## Get episodes of season
 Example 1
