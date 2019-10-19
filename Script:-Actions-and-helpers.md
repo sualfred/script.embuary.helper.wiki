@@ -6,7 +6,7 @@ Closes all dialogs and goes to provided path. If a media window is active it upd
 
 ## Play item
 
-Plays item via PlayMedia() but closes all dialogs before.
+Plays item via xbmc.Player().Play() but closes all dialogs before.
 
 `RunScript(script.embuary.helper,action=playitem,item='$ESCINFO[ListItem.Filenameandpath]')`
 
