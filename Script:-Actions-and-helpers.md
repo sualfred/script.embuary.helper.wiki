@@ -12,9 +12,13 @@ Plays item via PlayMedia() but closes all dialogs before.
 
 ## Play SFX sound
 
-Plays .wav file. Benefit: SFX sounds are not touching the player at all. GUI and player sounds are still hearable even the .wav is played.
+Plays .wav file. Benefit: SFX sounds are not touching the player at all. GUI and player sounds are still hearable even if the .wav is played.
 
 `RunScript(script.embuary.helper,action=playsfx,path='"special://skin/extras/holiday/winterintro.wav"')`
+
+To stop the SFX playback:
+
+`RunScript(script.embuary.helper,action=stopsfx)`
 
 ## Play all
 Plays all content of a container. This is also supported for widgets if a <onclick> command is provided to the widget container.
