@@ -6,9 +6,13 @@ Closes all dialogs and goes to provided path. If a media window is active it upd
 
 ## Play item
 
-Plays item via xbmc.Player().Play() but closes all dialogs before.
+Plays item via PlayMedia() or JSONRPC but closes all dialogs before.
 
+Playback started via PlayMedia()
 `RunScript(script.embuary.helper,action=playitem,item='$ESCINFO[ListItem.Filenameandpath]')`
+
+Playback started via JSONRPC (supported types are 'movie', 'episode' and 'song')
+`RunScript(script.embuary.helper,action=playitem,item=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType]`
 
 ## Play SFX sound
 
