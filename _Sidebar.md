@@ -39,6 +39,7 @@
 
 * [Important](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#important)
 * [Open .txt file](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#open-txt-file)
+* [Context menu](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#context-menu)
 * [Select dialog](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#select-dialog)
 * [Text viewer](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#textviewer)
 * [OK dialog](https://github.com/sualfred/script.embuary.helper/wiki/Script:-Creating-dialogs#ok-dialog)
