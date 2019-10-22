@@ -29,6 +29,7 @@ Note: Up to 30 select items are supported.
 <onclick>SetProperty(Context.2.Label,Second element label)</onclick>
 <onclick>SetProperty(Context.2.BuiltIn,ClearProperty(Foo,home)||SetProperty(Foo,bar,home)</onclick>
 <onclick>RunScript(script.embuary.helper,action=createcontext)</onclick>
+```
 
 ## Select dialog
 Creates a select dialog with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item. `||` can be replaced by adding an additonal argument called `splitby=`. This is useful if you want to combine multiple select dialogs, because each one would require a own action divider. 
