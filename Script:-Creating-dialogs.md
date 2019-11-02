@@ -33,16 +33,32 @@ Note: Up to 30 select items are supported.
 
 ## Select dialog
 Creates a select dialog with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item. `||` can be replaced by adding an additonal argument called `splitby=`. This is useful if you want to combine multiple select dialogs, because each one would require a own action divider. 
+If you want to store the window properties in another window, because you are facing window close/open race conditions, you can add `window=home` as argument. Just keep in mind to set the properties to that window, too. 
 
 **Example: Regular call**
-Note: Up to 30 select items are supported.
 
+Note: Up to 100 select items are supported.
+
+**Small select dialog
 ```
 <onclick>SetProperty(Dialog.1.Label,First element label)</onclick>
-<onclick>SetProperty(Dialog.1.BuiltIn,Skin.String(Foo,bar)</onclick>
+<onclick>SetProperty(Dialog.1.BuiltIn,Skin.String(Foo,bar))</onclick>
 <onclick>SetProperty(Dialog.2.Label,Second element label)</onclick>
-<onclick>SetProperty(Dialog.2.BuiltIn,ClearProperty(Foo,home)||SetProperty(Foo,bar,home)</onclick>
+<onclick>SetProperty(Dialog.2.BuiltIn,ActivateWindow(videos)||Notification(Message,Text))</onclick>
 <onclick>RunScript(script.embuary.helper,action=createselect,header=This is my heading)</onclick>
+```
+
+**Big select dialog with support for ListItem.Icon
+```
+<onclick>SetProperty(Dialog.1.Label,First element label,home)</onclick>
+<onclick>SetProperty(Dialog.1.Label2,First element label2,home)</onclick>
+<onclick>SetProperty(Dialog.1.Icon,First element icon,home)</onclick>
+<onclick>SetProperty(Dialog.1.BuiltIn,Skin.String(Foo,bar),home)</onclick>
+<onclick>SetProperty(Dialog.2.Label,Second element label,home)</onclick>
+<onclick>SetProperty(Dialog.2.Label2,Second element label2,home)</onclick>
+<onclick>SetProperty(Dialog.2.Icon,Second element icon,home)</onclick>
+<onclick>SetProperty(Dialog.2.BuiltIn,ActivateWindow(videos)||Notification(Message,Text),home)</onclick>
+<onclick>RunScript(script.embuary.helper,action=createselect,header=This is my heading,usedetails=true,window=home)</onclick>
 ```
 
 **Example: Split string and create select dialog based on values**
