@@ -19,10 +19,12 @@ Another option is to [store the text file content in a window property](https://
 
 ## Context menu
 Creates a context menu with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item. `||` can be replaced by adding an additonal argument called `splitby=`. This is useful if you want to combine multiple dialogs, because each one would require a own action divider. 
+
 If you want to store the window properties in another window, because you are facing window close/open race conditions, you can add `window=home` as argument. Just keep in mind to set the properties to that window, too. 
 
-Example: Regular call
 Note: Up to 100 select items are supported.
+
+**Example: Regular call**
 
 ```
 <onclick>SetProperty(Context.1.Label,First element label)</onclick>
@@ -34,13 +36,14 @@ Note: Up to 100 select items are supported.
 
 ## Select dialog
 Creates a select dialog with multiple supported actions per item. `||` is used as dividier if more than 1 action should be executed per item. `||` can be replaced by adding an additonal argument called `splitby=`. This is useful if you want to combine multiple select dialogs, because each one would require a own action divider. 
+
 If you want to store the window properties in another window, because you are facing window close/open race conditions, you can add `window=home` as argument. Just keep in mind to set the properties to that window, too. 
 
 **Example: Regular call**
 
 Note: Up to 100 select items are supported.
 
-__Small select dialog
+_Small select dialog_
 ```
 <onclick>SetProperty(Dialog.1.Label,First element label)</onclick>
 <onclick>SetProperty(Dialog.1.BuiltIn,Skin.String(Foo,bar))</onclick>
@@ -49,7 +52,7 @@ __Small select dialog
 <onclick>RunScript(script.embuary.helper,action=createselect,header=This is my heading)</onclick>
 ```
 
-__Big select dialog with support for ListItem.Icon
+_Big select dialog with support for ListItem.Icon_
 ```
 <onclick>SetProperty(Dialog.1.Label,First element label,home)</onclick>
 <onclick>SetProperty(Dialog.1.Label2,First element label2,home)</onclick>
