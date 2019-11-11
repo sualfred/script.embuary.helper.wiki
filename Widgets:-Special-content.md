@@ -138,27 +138,3 @@ Doesn't really return widget items, but sets window properties with stats of the
 * Window(Home).Property(test_Episodes)
 * Window(Home).Property(test_WatchedEpisodes)
 * Window(Home).Property(test_UnwatchedEpisodes)
-
-## Movie/TV show favourites
-Call
-
-`RunScript(script.embuary.helper,action=togglefav,dbid=$INFO[ListItem.DBID],type=$INFO[ListItem.DBType])`
-
-Enable context menu item
-
-`Skin.SetBool(EmbuaryFavs)`
-
-**Explanation**
-
-Kodi's internal favourite system is very basic and the content can be everything. There is no built-in function to only show favourite movies or shows. This script feature adds a own favourite system based on library tags (dunno why Kodi isn't doing it by default). It does not manipulate and does not work with the regular Kodi favourites.
-
-Movies will get the library tag `Fav. Kodi Movies` while TV shows will get `Fav. Kodi TV Shows`.
-These tags can be accessed by several addons (like the widgets of this script), the library video node editor or with following ?xsp paths:
-
-*Favourite movies*
-
-`videodb://movies/titles/?xsp=%7b%22group%22%3a%7b%22mixed%22%3afalse%2c%22type%22%3a%22none%22%7d%2c%22rules%22%3a%7b%22and%22%3a%5b%7b%22field%22%3a%22tag%22%2c%22operator%22%3a%22contains%22%2c%22value%22%3a%5b%22Fav.%20Kodi%20Movies%22%5d%7d%5d%7d%2c%22type%22%3a%22movies%22%7d&amp;reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)]`
-
-*Favourite TV shows*
-
-`videodb://tvshows/titles/?xsp=%7b%22group%22%3a%7b%22mixed%22%3afalse%2c%22type%22%3a%22none%22%7d%2c%22rules%22%3a%7b%22and%22%3a%5b%7b%22field%22%3a%22tag%22%2c%22operator%22%3a%22contains%22%2c%22value%22%3a%5b%22Fav.%20Kodi%20TV%20Shows%22%5d%7d%5d%7d%2c%22type%22%3a%22tvshows%22%7d&amp;reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)]`
