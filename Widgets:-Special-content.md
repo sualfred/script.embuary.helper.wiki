@@ -18,6 +18,23 @@ Example 3
 
 Returns the cast of a item. The listing has no <onclick> command set so skinners can use what ever they want by adding their own commands to the list container.
 
+## Get fanarts and artwork of paths and playlists for background implemenations
+Example
+
+`<content sortby="random" limit="50">plugin://script.embuary.helper?info=getfanartsbypath&amp;path='"$INFO[Container(300).ListItem.Property(backgroundPlaylist)]"'&amp;reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)]</content>'`
+
+Usefully if skinners want to use backgrounds based on playlists or paths. Only returns items with an existing fanart.
+Also available are all `ListItem.Art(foo)`values and `ListItem.Title`.
+
+## Get set cast
+Example
+
+`plugin://script.embuary.helper?info=getsetcast&dbid=$INFO[ListItem.DBID]'`
+
+Returns the cast of a movie set item. Roles are merged if different.
+Role is also available by `ListItem.Property(role)`
+
+
 ## Get resource addon images by string
 Example 1
 
