@@ -35,11 +35,6 @@ This "helper" is disabled by default and has to be enabled.
 
 `<onload condition="!Skin.HasSetting(ClearPlaylist)">Skin.ToggleSetting(ClearPlaylist)</onload>`
 
-## Kodi user profile and master lock issues
-The Kodi profile system isn't in a good shape and never was. Since Kodi 18 it's even worse and it's possible that wrong content is displayed or the GUI is messed up completely (missing labels etc). 
-
-As workaround the service monitors some login / master mode stuff to reload the skin to get rid of the most issues. This feature cannot be disabled.
-
 ## Auto refresh widgets
 Useful to refresh dynamic widget containers. The service is providing a refresh interval to a window property after:
 * a library item has been updated
@@ -88,6 +83,7 @@ The script automatically adds artworks to the currently playing song if some of 
 This is happen automatically and needs no further implementation.
 
 ## Auto fullscreen on playback
+** Only for Kodi Leia - not required in Kodi Matrix **
 This feature forces Kodi to switch to fullscreen when playback is going to be started. It's disabled by default.
 
 **Enable/disable auto fullscreen**
@@ -95,6 +91,7 @@ This feature forces Kodi to switch to fullscreen when playback is going to be st
 `Skin.ToggleSetting(StartPlayerFullscreen)`
 
 ## Next item of video playlist
+** Only for Kodi Leia - not required in Kodi Matrix **
 There is no Kodi builtin to get information about the next queued playlist item of the video player. This monitor gets rid of this issue and stores nearly all available info labels as window property. The info labels get fetched automatically and there is no need to activate this feature.
 
 **Available properties (if information exists)**
@@ -140,6 +137,18 @@ Stores width, height and aspect ratio of the most common player artwork info lab
 * `$INFO[Window(home).Property(Pvr.EPGEventIcon.width)]` (width)
 * `$INFO[Window(home).Property(Pvr.EPGEventIcon.height)]` (height)
 * `$INFO[Window(home).Property(Pvr.EPGEventIcon.ar)]` (aspect ratio)
+
+## Player icon blurring
+Blurs the player icon with a radius of 5. 
+Disabled by default. To enable it:
+
+```
+<onload condition="!Skin.HasSetting(BlurPlayerIcon)">Skin.ToggleSetting(BlurPlayerIcon)</onload>	
+```
+
+***Available properties**
+* `$INFO[Window(home).Property(playericon_blurred)]`
+* `$INFO[Window(home).Property(playericon_color)]`
 
 ## Detect and populate library tags
 A task is scanning the video DB for library tags on startup, library scan or cleanup and stores them in window properties. With this info labels skinners have the option to automatically populate hubs based on library tags for example. 
