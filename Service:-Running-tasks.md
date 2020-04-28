@@ -83,7 +83,8 @@ The script automatically adds artworks to the currently playing song if some of 
 This is happen automatically and needs no further implementation.
 
 ## Auto fullscreen on playback
-** Only for Kodi Leia - not required in Kodi Matrix **
+**Only for Kodi Leia - not required in Kodi Matrix**
+
 This feature forces Kodi to switch to fullscreen when playback is going to be started. It's disabled by default.
 
 **Enable/disable auto fullscreen**
@@ -91,7 +92,8 @@ This feature forces Kodi to switch to fullscreen when playback is going to be st
 `Skin.ToggleSetting(StartPlayerFullscreen)`
 
 ## Next item of video playlist
-** Only for Kodi Leia - not required in Kodi Matrix **
+**Only for Kodi Leia - not required in Kodi Matrix**
+
 There is no Kodi builtin to get information about the next queued playlist item of the video player. This monitor gets rid of this issue and stores nearly all available info labels as window property. The info labels get fetched automatically and there is no need to activate this feature.
 
 **Available properties (if information exists)**
