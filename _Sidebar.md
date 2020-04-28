@@ -60,7 +60,6 @@ _________________
 * [Restarting the service](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#restarting-the-service)
 * [Global background images](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#global-random-background-images)
 * [Auto playlist clearing](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-playlist-clearing)
-* [Kodi profile workarounds](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#kodi-user-profile-and-master-lock-issues)
 * [Auto refresh widgets](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-refresh-widgets)
 * [Player audio track detection](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#player-audio-track-detection)
 * [Player audio and subtitle info labels](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#player-audio-and-subtitle-info-labels)
