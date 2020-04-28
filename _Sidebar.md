@@ -69,6 +69,7 @@ _________________
 * [Auto fullscreen on playback](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#auto-fullscreen-on-playback)
 * [Next item of video playlist](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#next-item-of-video-playlist)
 * [Player artwork dimension and aspect ratio](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#player-artwork-dimension-and-aspect-ratio)
+* [Player icon blurring](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#player-icon-blurring)
 * [Detect / populate library tags](https://github.com/sualfred/script.embuary.helper/wiki/Service:-Running-tasks#detect-and-populate-library-tags)
 
 _________________
@@ -110,6 +111,8 @@ _________________
 ### [Special content](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content)
 
 * [Cast](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-cast)
+* [Get set cast](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-set-cast)
+* [Get path / playlist items with existing fanart](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-path--playlist-items-with-existing-fanart)
 * [Get resource image by string](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-resource-addon-images-by-string)
 * [Get item details by DBID](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#get-item-details-by-dbid)
 * [Parse own JSON](https://github.com/sualfred/script.embuary.helper/wiki/Widgets:-Special-content#parse-own-json-calls-to-the-script)
