@@ -26,7 +26,7 @@ Example
 Returns the cast of a movie set item. Roles are merged if different.
 Role is also available by `ListItem.Property(role)`
 
-## Get fanarts and artwork of paths and playlists for background implemenations
+## Get path / playlist items with existing fanart
 Example
 
 `<content sortby="random" limit="50">plugin://script.embuary.helper?info=getfanartsbypath&amp;path='"$INFO[Container(300).ListItem.Property(backgroundPlaylist)]"'&amp;reload=$INFO[Window(home).Property(EmbuaryWidgetUpdate)]</content>'`
