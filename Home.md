@@ -13,7 +13,7 @@ But since it's feature rich it's also useful for any other skinner who wants to 
 
 ## Where to get it
 * The most current versions are always available on [my private Kodi repo](https://repo.derfred.net/repositories/repository.fredsrepo/repository.fredsrepo-1.0.7.zip)
-* The Leia version gets updated in intervals on the official Kodi repo
+* The versions gets updated in intervals on the official Kodi repo
 * The Krypton version never hits the Kodi repo and is only available on my personal one
 
 ## Important for TVOS and some Linux users
