@@ -8,7 +8,8 @@ But since it's feature rich it's also useful for any other skinner who wants to 
 
 ## Supported Kodi versions
 * Krypton (EOL. This wiki could have functions that aren't available for Kodi 17)
-* Leia
+* Leia (Will be EOL once Matrix hits RC or stable)
+* Matrix
 
 ## Where to get it
 * The most current versions are always available on [my private Kodi repo](https://repo.derfred.net/repositories/repository.fredsrepo/repository.fredsrepo-1.0.7.zip)
