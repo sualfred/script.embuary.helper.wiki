@@ -12,10 +12,11 @@ Returns in progress items.
 ## Get next up episode
 Example
 
-`plugin://script.embuary.helper/?info=getnextup&tag=HDR`
+`plugin://script.embuary.helper/?info=getnextup&tag=HDR&playlist=special://skin/extras/myplaylist.xsp`
 
 **Explanation**
 * tag = optional, additional filter option to filter by library tag 
+* playlist = optional, additional filter option to filter by content of a playlist
 
 ## Get recently updated TV shows
 
